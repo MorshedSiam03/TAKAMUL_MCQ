@@ -36,12 +36,15 @@ import cableConnectorQuestions from './data/cableConnectorQuestions.json';
 import powerLineQuestions from './data/powerLineQuestions.json';
 import workshopWorkerQuestions from './data/workshopWorkerQuestions.json';
 import streetCleanerQuestions from './data/streetCleanerQuestions.json';
+import motorcycleDriverQuestions from './data/motorcycleDriverQuestions.json';
+import craneWorkerQuestions from './data/craneWorkerQuestions.json';
+import farmWorkerQuestions from './data/farmWorkerQuestions.json';
+import foodBeverageQuestions from './data/foodBeverageQuestions.json';
 import CategorySelect from './components/CategorySelect';
 import ExamStartModal from './components/ExamStartModal';
 import ExamCompleteScreen from './components/ExamCompleteScreen';
 import ExamHeader from './components/ExamHeader';
 import EndPage from './components/EndPage';
-import ProgressBar from './components/ProgressBar';
 import QuestionCard from './components/QuestionCard';
 import QuestionFooter from './components/QuestionFooter';
 import QuizFooter from './components/QuizFooter';
@@ -444,6 +447,50 @@ const categories = [
     questionCount: 15,
     questions: streetCleanerQuestions,
   },
+  {
+    id: 'motorcycle-driver',
+    title: 'Motorcycle Driver',
+    headerTitle: 'মোটরসাইকেল ড্রাইভার পরীক্ষা',
+    description: 'হেলমেট ও সুরক্ষা সরঞ্জাম, ট্রাফিক নিয়ম, নিরাপদ চালনা ও ডেলিভারি নিরাপত্তা।',
+    image: '/images/LOAD-UNLOAD.png',
+    imageAlt: 'মোটরসাইকেল',
+    icon: 'MD',
+    questionCount: 15,
+    questions: motorcycleDriverQuestions,
+  },
+  {
+    id: 'crane-worker',
+    title: 'Crane Worker',
+    headerTitle: 'ক্রেন ওয়ার্কার পরীক্ষা',
+    description: 'ক্রেন পরিদর্শন, লোড চার্ট, রিগিং ও স্লিং, হাতের সংকেত এবং উত্তোলন নিরাপত্তা।',
+    image: '/images/images__1_-removebg-preview.png',
+    imageAlt: 'ক্রেন',
+    icon: 'CR',
+    questionCount: 30,
+    questions: craneWorkerQuestions,
+  },
+  {
+    id: 'farm-worker',
+    title: 'Farm Worker',
+    headerTitle: 'ফার্ম ওয়ার্কার পরীক্ষা',
+    description: 'কীটনাশক ব্যবহার, ট্র্যাক্টর ও কৃষি যন্ত্র, পশু পালন এবং গরমে কাজের নিরাপত্তা।',
+    image: '/images/Cleaning.png',
+    imageAlt: 'খামারের সরঞ্জাম',
+    icon: 'FW',
+    questionCount: 30,
+    questions: farmWorkerQuestions,
+  },
+  {
+    id: 'food-beverage',
+    title: 'Food & Beverage',
+    headerTitle: 'ফুড অ্যান্ড বেভারেজ পরীক্ষা',
+    description: 'খাদ্য নিরাপত্তা, তাপমাত্রা নিয়ন্ত্রণ, ক্রস-কন্টামিনেশন, ব্যক্তিগত স্বাস্থ্যবিধি ও পানীয় পরিবেশন।',
+    image: '/images/Cleaning.png',
+    imageAlt: 'খাবার ও পানীয়',
+    icon: 'FB',
+    questionCount: 15,
+    questions: foodBeverageQuestions,
+  },
 ];
 
 function getExamDurationSeconds(questionCount = 15) {
@@ -537,9 +584,20 @@ function ExamRoute({
   const examDurationSeconds = getExamDurationSeconds(categoryQuestionCount);
 
   return (
-    <main className="h-screen w-full overflow-hidden bg-[#f5f1eb] p-0">
-      <section className="flex h-full min-h-0 w-full flex-col bg-white">
-        <div className="grid min-h-0 flex-1 grid-cols-[140px_minmax(0,1fr)] items-stretch max-[900px]:grid-cols-[112px_minmax(0,1fr)] max-[600px]:grid-cols-[64px_minmax(0,1fr)]">
+    <main className="h-screen w-full overflow-hidden bg-[#eef6f6] p-0">
+      <section className="flex h-full min-h-0 w-full flex-col">
+        <div className="shrink-0">
+          <ExamHeader
+            currentQuestion={currentQuestion}
+            totalQuestions={questions.length}
+            answeredCount={answeredCount}
+            title={selectedCategory.title}
+            remainingSeconds={Math.max(examDurationSeconds - elapsedSeconds, 0)}
+            onChangeCategory={onChangeCategory}
+            onFinishExam={onFinishRequest}
+          />
+        </div>
+        <div className="grid min-h-0 flex-1 grid-cols-[110px_minmax(0,1fr)] items-stretch max-[600px]:grid-cols-[56px_minmax(0,1fr)]">
           <QuizFooter
             answeredCount={answeredCount}
             totalQuestions={questions.length}
@@ -548,23 +606,8 @@ function ExamRoute({
             onQuestionSelect={onQuestionSelect}
           />
           <div className="flex min-h-0 min-w-0 flex-col">
-            <div className="shrink-0">
-              <ExamHeader
-                currentQuestion={currentQuestion}
-                totalQuestions={questions.length}
-                title={selectedCategory.headerTitle}
-                remainingSeconds={Math.max(examDurationSeconds - elapsedSeconds, 0)}
-                onChangeCategory={onChangeCategory}
-                onFinishExam={onFinishRequest}
-              />
-              <ProgressBar
-                currentQuestion={currentQuestion}
-                totalQuestions={questions.length}
-                answeredCount={answeredCount}
-              />
-            </div>
             <div className="flex min-h-0 min-w-0 flex-1 flex-col">
-              <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain">
+              <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-4 max-[600px]:p-2">
                 <QuestionCard
                   question={question}
                   questionNumber={currentQuestion + 1}

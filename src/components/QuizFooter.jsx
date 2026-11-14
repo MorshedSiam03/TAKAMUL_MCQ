@@ -7,24 +7,42 @@ function QuizFooter({
   onQuestionSelect,
 }) {
   const currentButtonRef = useRef(null);
+  const listRef = useRef(null);
 
   useEffect(() => {
     currentButtonRef.current?.scrollIntoView({ block: 'nearest' });
   }, [currentQuestion]);
 
+  const scrollUp = () => listRef.current?.scrollBy({ top: -200, behavior: 'smooth' });
+  const scrollDown = () => listRef.current?.scrollBy({ top: 200, behavior: 'smooth' });
+
   return (
-    <aside className="flex h-full min-h-0 flex-col gap-5 overflow-y-auto overscroll-contain border-r border-[rgb(27,82,87)] bg-[linear-gradient(180deg,rgb(228,242,243),white_72%)] px-3 py-4 font-sans text-sm max-[900px]:gap-3 max-[900px]:px-2 max-[900px]:py-5 max-[600px]:gap-3 max-[600px]:px-1 max-[600px]:py-4" aria-label="Question navigator">
-      <div className="text-center max-[600px]:hidden">
-        <span className="block text-[10px] font-bold uppercase tracking-widest text-[rgb(27,82,87)]">প্রশ্নসমূহ</span> 
-      </div>
-      <div className="grid grid-cols-1 gap-2">
+    <aside className="flex h-full min-h-0 flex-col bg-[#eef6f6] py-3 font-sans" aria-label="Question navigator">
+      <button
+        className="mx-auto mb-2 grid h-9 w-16 place-items-center rounded text-[#1b5257] transition hover:bg-[#c3dfe0] max-[600px]:w-10"
+        type="button"
+        onClick={scrollUp}
+        aria-label="Scroll questions up"
+      >
+        <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
+          <path d="M6 15l6-6 6 6" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </button>
+
+      <div ref={listRef} className="flex min-h-0 flex-1 flex-col gap-2 overflow-y-auto overscroll-contain px-3 max-[600px]:px-1.5 [scrollbar-width:none]">
         {Array.from({ length: totalQuestions }, (_, index) => {
           const isAnswered = selectedAnswers[index] !== undefined;
           const isCurrent = index === currentQuestion;
 
           return (
             <button
-              className={`h-10 w-10 justify-self-center rounded-lg border text-md font-semibold transition-all max-[900px]:h-8.5 max-[900px]:w-8.5 max-[600px]:h-7 max-[600px]:w-7 max-[600px]:rounded-md max-[600px]:text-[10px] ${isCurrent ? 'border-white bg-[rgb(27,82,87)] text-white shadow-[0_0_0_3px_rgb(36,109,115)]' : isAnswered ? 'border-[rgb(36,109,115)] bg-[rgb(36,109,115)] text-white' : 'border-[rgba(36,109,115,0.25)] bg-white/75 text-[rgb(27,82,87)]'} hover:-translate-y-0.5 hover:border-[rgb(27,82,87)] hover:bg-[rgb(36,109,115)] hover:text-white`}
+              className={`relative h-11 w-full shrink-0 rounded text-base font-semibold transition-colors max-[600px]:h-9 max-[600px]:text-sm ${
+                isCurrent
+                  ? 'bg-[#7fb7ba] text-[#1b5257] [clip-path:polygon(0_0,85%_0,100%_50%,85%_100%,0_100%)]'
+                  : isAnswered
+                    ? 'bg-[#a9d0d2] text-[#1b5257]'
+                    : 'bg-[#d3e8e9] text-[#5b7f82] hover:bg-[#c3dfe0]'
+              }`}
               type="button"
               key={index}
               ref={isCurrent ? currentButtonRef : null}
@@ -33,10 +51,24 @@ function QuizFooter({
               aria-current={isCurrent ? 'step' : undefined}
             >
               {index + 1}
+              {isAnswered && !isCurrent && (
+                <span className="absolute right-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-[#1b5257]" aria-hidden="true" />
+              )}
             </button>
           );
         })}
       </div>
+
+      <button
+        className="mx-auto mt-2 grid h-9 w-16 place-items-center rounded text-[#1b5257] transition hover:bg-[#c3dfe0] max-[600px]:w-10"
+        type="button"
+        onClick={scrollDown}
+        aria-label="Scroll questions down"
+      >
+        <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
+          <path d="M6 9l6 6 6-6" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </button>
     </aside>
   );
 }

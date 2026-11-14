@@ -7,15 +7,20 @@ function QuestionFooter({
   onBack,
   onNext,
 }) {
+  const buttonClass =
+    'min-w-44 cursor-pointer rounded-md border border-white bg-white px-6 py-3 font-sans text-xl font-semibold text-[#1b5257] shadow-sm transition hover:bg-[#e4f2f3] disabled:cursor-not-allowed disabled:opacity-50 max-[600px]:min-w-0 max-[600px]:flex-1 max-[600px]:px-3 max-[600px]:text-base';
+
   return (
-    <footer className="z-10 flex shrink-0 items-center justify-between gap-5 border-t-2 border-[rgb(36,109,115)] bg-[linear-gradient(90deg,rgb(228,242,243),white_60%)] px-12 py-4 font-sans text-xs text-[#66727d] shadow-[0_-8px_20px_rgba(27,82,87,0.08)] backdrop-blur max-[900px]:px-8 max-[600px]:flex-col max-[600px]:items-stretch max-[600px]:px-5">
-      <span className="rounded-full border border-[rgba(36,109,115,0.2)] bg-white/80 px-3 py-1.5 font-semibold text-[rgb(27,82,87)]">{answeredCount} / {totalQuestions} answered</span>
-      <div className="flex gap-2.5 max-[600px]:justify-end">
-        <button className="cursor-pointer rounded-lg border border-[rgba(36,109,115,0.35)] bg-white px-5 py-3 font-sans text-xs font-bold text-[rgb(27,82,87)] shadow-sm transition hover:-translate-y-0.5 hover:bg-[rgb(228,242,243)] disabled:cursor-not-allowed disabled:border-[#dce3e8] disabled:text-[#b7bdc1]" type="button" onClick={onBack} disabled={isFirstQuestion}>
-          পিছনে
+    <footer className="flex shrink-0 items-center justify-between gap-4 bg-[linear-gradient(120deg,rgb(27,82,87),rgb(36,109,115)_58%,rgb(54,132,136))] px-5 pb-6 pt-3 font-sans max-[600px]:px-3 max-[600px]:pb-4">
+      <span className="text-sm text-[#cfe6e7] max-[600px]:hidden">
+        {answeredCount} / {totalQuestions} answered
+      </span>
+      <div className="flex gap-3 max-[600px]:w-full">
+        <button className={buttonClass} type="button" onClick={onBack} disabled={isFirstQuestion}>
+          &lt; পিছনে
         </button>
-        <button className="cursor-pointer rounded-lg border border-[rgb(36,109,115)] bg-[rgb(36,109,115)] px-5 py-3 font-sans text-xs font-bold text-white shadow-[0_4px_10px_rgba(36,109,115,0.2)] transition hover:-translate-y-0.5 hover:bg-[rgb(27,82,87)] disabled:cursor-not-allowed disabled:border-[#e7ebed] disabled:bg-[#e7ebed] disabled:text-[#aeb4b7]" type="button" onClick={onNext} disabled={!isAnswerSelected}>
-          {isLastQuestion ? 'জমা দিন' : 'এগিয়ে যান'}
+        <button className={buttonClass} type="button" onClick={onNext} disabled={!isAnswerSelected}>
+          {isLastQuestion ? 'জমা দিন' : 'এগিয়ে যান >'}
         </button>
       </div>
     </footer>

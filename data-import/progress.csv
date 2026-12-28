@@ -29,7 +29,7 @@ trade_id,trade_name,status,question_count,picture_count
 5,Plasterer,done,100,20
 6,Painting,done,100,20
 36,Tile setter,done,100,20
-63,Concrete,todo,0,0
+63,Concrete,done,100,20
 66,Gypsum Worker,todo,0,0
 15,Carpentry,todo,0,0
 48,Stone mason,todo,0,0

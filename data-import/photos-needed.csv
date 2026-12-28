@@ -22,3 +22,7 @@ trade_id,trade_name,item,note
 36,Tile setter,Angle grinder with diamond blade,Free picture was damaged by background removal; a plain grinder picture is used instead
 36,Tile setter,Notched trowel photo without a watermark,The clean large photo has a watermark; a drawing and a small photo (195 px) are used
 36,Tile setter,Bridge wet tile saw without a brand name,The only clean free picture shows a brand name; it is used
+63,Concrete,Drum concrete mixer,Every free picture found had a busy background; asked as text questions instead
+63,Concrete,Poker vibrator,No free picture with a plain background found; asked as text questions instead
+63,Concrete,Bull float,The only free picture found had a busy background; asked as a text question instead
+63,Concrete,Steel finishing trowel alone,The only plain picture shows a smooth and a notched trowel together; the question asks about both

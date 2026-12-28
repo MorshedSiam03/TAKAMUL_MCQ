@@ -26,3 +26,7 @@ trade_id,trade_name,item,note
 63,Concrete,Poker vibrator,No free picture with a plain background found; asked as text questions instead
 63,Concrete,Bull float,The only free picture found had a busy background; asked as a text question instead
 63,Concrete,Steel finishing trowel alone,The only plain picture shows a smooth and a notched trowel together; the question asks about both
+66,Gypsum Worker,Line laser level,Free picture was damaged by background removal; the laser warning sign is used instead
+66,Gypsum Worker,Cordless screwdriver or drywall screw gun without a brand name,Every clean free picture found shows a brand name; it is used
+66,Gypsum Worker,Hole saw on a clean white background,Background removal left a small shadow and a thin line on the free picture used; a cleaner one would be better
+66,Gypsum Worker,Paddle mixer for joint compound,The only free picture found had a busy background; asked as text questions instead

@@ -1,7 +1,10 @@
 import { useMemo, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { matchesSearch, searchOccupations } from '../lib/occupationSearch';
+import useAppUpdate from '../lib/useAppUpdate';
 import logo from '../assets/Skills_Verification_Training_Center_Emblem-removebg-preview.png';
 
-const PAGE_SIZE = 9;
+const PAGE_SIZE = 15;
 
 const toBn = (value) => Number(value).toLocaleString('bn-BD');
 
@@ -22,26 +25,6 @@ function ArrowIcon({ className = '' }) {
   );
 }
 
-function ClockIcon({ className = '' }) {
-  return (
-    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-      <circle cx="12" cy="12" r="9" />
-      <path d="M12 7v5l3 2" strokeLinecap="round" />
-    </svg>
-  );
-}
-
-function ListIcon({ className = '' }) {
-  return (
-    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-      <path d="M9 6h11M9 12h11M9 18h11" strokeLinecap="round" />
-      <circle cx="4.5" cy="6" r="1" fill="currentColor" />
-      <circle cx="4.5" cy="12" r="1" fill="currentColor" />
-      <circle cx="4.5" cy="18" r="1" fill="currentColor" />
-    </svg>
-  );
-}
-
 function PhoneIcon({ className = '' }) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
@@ -53,28 +36,47 @@ function PhoneIcon({ className = '' }) {
   );
 }
 
+function RefreshIcon({ className = '' }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+      <path d="M20 11a8 8 0 00-14-4.5L4 9M4 4v5h5M4 13a8 8 0 0014 4.5l2-2.5M20 20v-5h-5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
 function CategorySelect({ categories, onSelect }) {
   const [searchTerm, setSearchTerm] = useState('');
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [occupationCount, setOccupationCount] = useState(PAGE_SIZE);
   const categoriesRef = useRef(null);
+  const { updateAvailable, updating, applyUpdate } = useAppUpdate();
 
   const totalQuestions = useMemo(
-    () => categories.reduce((sum, category) => sum + (category.questions?.length ?? 0), 0),
+    () => categories.reduce((sum, category) => sum + (category.questions?.length ?? category.totalQuestions ?? 0), 0),
     [categories],
   );
 
   const filteredCategories = useMemo(() => {
-    const normalizedTerm = searchTerm.trim().toLowerCase();
-    if (!normalizedTerm) return categories;
+    if (!searchTerm.trim()) return categories;
 
     return categories.filter((category) =>
-      [category.title, category.headerTitle, category.description, category.id]
-        .filter(Boolean)
-        .join(' ')
-        .toLowerCase()
-        .includes(normalizedTerm),
+      matchesSearch(
+        [category.title, category.headerTitle, category.description, category.id].filter(Boolean).join(' '),
+        searchTerm,
+      ),
     );
   }, [categories, searchTerm]);
+
+  // Every occupation can be found; one whose exam has no questions yet is shown without a link.
+  const occupationResults = useMemo(
+    () =>
+      searchOccupations(searchTerm).map((occupation) => ({
+        ...occupation,
+        exam: occupation.exams.map((id) => categories.find((category) => category.id === id)).find(Boolean),
+      })),
+    [categories, searchTerm],
+  );
+  const visibleOccupations = occupationResults.slice(0, occupationCount);
 
   const visibleCategories = filteredCategories.slice(0, visibleCount);
   const isShowingAll = visibleCount >= filteredCategories.length;
@@ -82,6 +84,7 @@ function CategorySelect({ categories, onSelect }) {
   function handleSearch(value) {
     setSearchTerm(value);
     setVisibleCount(PAGE_SIZE);
+    setOccupationCount(PAGE_SIZE);
   }
 
   function scrollToCategories() {
@@ -101,8 +104,19 @@ function CategorySelect({ categories, onSelect }) {
             <p className="m-0 truncate text-base font-bold text-white sm:text-lg">স্কিল ভেরিফিকেশন ট্রেনিং সেন্টার</p>
             <p className="m-0 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#f2c15b]">SVTC · Dhaka</p>
           </div>
+          {updateAvailable && (
+            <button
+              type="button"
+              onClick={applyUpdate}
+              disabled={updating}
+              className="ml-auto inline-flex shrink-0 items-center gap-2 rounded-lg bg-white px-4 py-2.5 text-sm font-semibold text-[#123d3b] transition hover:bg-[#e4f2f3] disabled:opacity-70 max-[480px]:px-3"
+            >
+              <RefreshIcon className={`h-4 w-4 ${updating ? 'animate-spin' : ''}`} />
+              {updating ? 'আপডেট হচ্ছে...' : 'আপডেট করুন'}
+            </button>
+          )}
           <a
-            className="ml-auto inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#e7a52b] px-4 py-2.5 text-sm font-semibold text-[#123d3b] transition hover:bg-[#f2c15b] max-[480px]:px-3"
+            className={`${updateAvailable ? '' : 'ml-auto '}inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#e7a52b] px-4 py-2.5 text-sm font-semibold text-[#123d3b] transition hover:bg-[#f2c15b] max-[480px]:px-3`}
             href="tel:+8801620009550"
           >
             <PhoneIcon className="h-4 w-4" />
@@ -171,50 +185,72 @@ function CategorySelect({ categories, onSelect }) {
           </div>
           <span className="rounded-full border border-[#d7dfd9] bg-white px-4 py-2 text-sm font-semibold text-[#52635d]">
             {searchTerm.trim()
-              ? `${toBn(filteredCategories.length)}টি ফলাফল`
+              ? `${toBn(filteredCategories.length)}টি পরীক্ষা, ${toBn(occupationResults.length)}টি পেশা`
               : `মোট ${toBn(filteredCategories.length)}টি বিভাগ`}
           </span>
         </div>
 
         {visibleCategories.length > 0 ? (
-          <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
-            {visibleCategories.map((category) => {
-              const questionCount = category.questionCount ?? 15;
-              return (
-                <button
-                  className="group flex flex-col rounded-2xl border border-[#e1e8e6] bg-white p-6 text-left shadow-[0_1px_2px_rgba(18,61,59,0.04)] transition duration-200 hover:-translate-y-1 hover:border-[rgb(36,109,115)] hover:shadow-[0_18px_40px_rgba(27,82,87,0.12)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[rgb(36,109,115)]"
-                  type="button"
-                  key={category.id}
-                  onClick={() => onSelect(category)}
-                >
-                  <div className="mb-5 flex items-start justify-between gap-4">
-                    <span className="grid h-14 w-14 shrink-0 place-items-center overflow-hidden rounded-xl bg-[#e4f2f3] p-2 transition group-hover:bg-[#d3e8e9]">
-                      <img className="h-full w-full object-contain" src={category.image} alt={category.imageAlt} loading="lazy" />
-                    </span>
-                    <span className="grid h-9 w-9 place-items-center rounded-full border border-[#e1e8e6] text-[rgb(36,109,115)] transition group-hover:border-[rgb(36,109,115)] group-hover:bg-[rgb(36,109,115)] group-hover:text-white">
-                      <ArrowIcon className="h-4 w-4" />
-                    </span>
-                  </div>
-                  <h3 className="m-0 text-lg font-bold text-[#123d3b]">{category.title}</h3>
-                  {category.headerTitle && (
-                    <p className="mt-0.5 text-sm font-medium text-[rgb(36,109,115)]">{category.headerTitle}</p>
-                  )}
-                  <p className="mb-5 mt-3 flex-1 text-sm leading-relaxed text-[#66727d]">{category.description}</p>
-                  <div className="flex items-center gap-4 border-t border-[#eef2f1] pt-4 text-xs font-semibold text-[#52635d]">
-                    <span className="inline-flex items-center gap-1.5">
-                      <ListIcon className="h-4 w-4 text-[rgb(36,109,115)]" />
-                      {toBn(questionCount)}টি প্রশ্ন
-                    </span>
-                    <span className="inline-flex items-center gap-1.5">
-                      <ClockIcon className="h-4 w-4 text-[rgb(36,109,115)]" />
-                      {toBn(questionCount * 2)} মিনিট
-                    </span>
-                  </div>
-                </button>
-              );
-            })}
+          <div className="overflow-hidden rounded-2xl border border-[#e1e8e6] bg-white">
+            <table className="w-full border-collapse text-left">
+              <thead className="bg-[#e4f2f3] text-sm text-[#123d3b]">
+                <tr>
+                  <th scope="col" className="w-16 py-3.5 pl-6 font-semibold max-md:hidden">নং</th>
+                  <th scope="col" className="py-3.5 pl-3 pr-1.5 font-semibold sm:px-4">পরীক্ষার নাম</th>
+                  <th scope="col" className="whitespace-nowrap px-1.5 py-3.5 font-semibold sm:px-4">প্রশ্ন</th>
+                  <th scope="col" className="whitespace-nowrap px-1.5 py-3.5 font-semibold sm:px-4">সময়</th>
+                  <th scope="col" className="py-3.5 pl-1.5 pr-3 sm:pr-6">
+                    <span className="sr-only">পরীক্ষা শুরু</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {visibleCategories.map((category, index) => {
+                  const questionCount = category.questionCount ?? 15;
+                  return (
+                    <tr
+                      key={category.id}
+                      onClick={() => onSelect(category)}
+                      className="group cursor-pointer border-t border-[#eef2f1] transition-colors hover:bg-[#f5faf9]"
+                    >
+                      <td className="py-3 pl-6 text-sm text-[#52635d] max-md:hidden">{toBn(index + 1)}</td>
+                      <td className="py-3 pl-3 pr-1.5 sm:px-4">
+                        <div className="flex items-center gap-2 sm:gap-4">
+                          <span className="grid h-12 w-12 shrink-0 place-items-center overflow-hidden rounded-xl bg-[#e4f2f3] p-1.5 max-sm:h-10 max-sm:w-10 max-[350px]:hidden">
+                            <img className="h-full w-full object-contain" src={category.image} alt="" loading="lazy" />
+                          </span>
+                          <div className="min-w-0">
+                            <p className="m-0 wrap-anywhere font-bold leading-snug text-[#123d3b] max-sm:text-sm">{category.title}</p>
+                            {category.headerTitle && (
+                              <p className="mt-0.5 text-sm text-[rgb(36,109,115)] max-sm:text-xs">{category.headerTitle}</p>
+                            )}
+                          </div>
+                        </div>
+                      </td>
+                      <td className="whitespace-nowrap px-1.5 py-3 text-sm text-[#52635d] sm:px-4">{toBn(questionCount)}টি</td>
+                      <td className="whitespace-nowrap px-1.5 py-3 text-sm text-[#52635d] sm:px-4">{toBn(questionCount * 2)} <span className="sm:hidden">মি.</span><span className="max-sm:hidden">মিনিট</span></td>
+                      <td className="py-3 pl-1.5 pr-3 text-right sm:pr-6">
+                        {/* The whole row is clickable; this button is what keyboards and screen readers use. */}
+                        <button
+                          type="button"
+                          aria-label={`${category.title} পরীক্ষা শুরু করুন`}
+                          onClick={(event) => {
+                            event.stopPropagation();
+                            onSelect(category);
+                          }}
+                          className="inline-flex items-center gap-2 whitespace-nowrap rounded-lg border border-[rgb(36,109,115)] p-2.5 text-sm font-semibold text-[rgb(36,109,115)] transition-colors group-hover:bg-[rgb(36,109,115)] group-hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[rgb(36,109,115)] sm:px-4 sm:py-2"
+                        >
+                          <span className="max-sm:hidden">শুরু করুন</span>
+                          <ArrowIcon className="h-4 w-4" />
+                        </button>
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
           </div>
-        ) : (
+        ) : occupationResults.length === 0 && (
           <div className="rounded-2xl border border-dashed border-[#bdd0d1] bg-white p-12 text-center">
             <SearchIcon className="mx-auto h-10 w-10 text-[#9cc5c7]" />
             <p className="mt-4 text-lg font-semibold text-[#173e3a]">কোনো বিভাগ পাওয়া যায়নি</p>
@@ -234,6 +270,45 @@ function CategorySelect({ categories, onSelect }) {
               {isShowingAll ? 'কম দেখুন' : `আরও দেখুন (${toBn(filteredCategories.length - visibleCount)}টি বাকি)`}
               <ArrowIcon className={`h-4 w-4 ${isShowingAll ? '-rotate-90' : 'rotate-90'}`} />
             </button>
+          </div>
+        )}
+
+        {occupationResults.length > 0 && (
+          <div className={visibleCategories.length > 0 ? 'mt-12' : ''}>
+            <h3 className="mb-4 text-xl font-bold text-[#123d3b]">পেশা অনুযায়ী পরীক্ষা</h3>
+            <ul className="divide-y divide-[#eef2f1] overflow-hidden rounded-2xl border border-[#e1e8e6] bg-white">
+              {visibleOccupations.map(({ english, bangla, exam }) => (
+                <li className="flex items-center justify-between gap-3 px-4 py-3 sm:px-6" key={english + bangla}>
+                  <div className="min-w-0">
+                    <p className="m-0 font-bold leading-snug text-[#123d3b]">{bangla}</p>
+                    <p className="mt-0.5 text-sm text-[#52635d]">{english}</p>
+                    {exam && <p className="mt-0.5 text-sm text-[rgb(36,109,115)]">পরীক্ষা: {exam.title}</p>}
+                  </div>
+                  {exam ? (
+                    <button
+                      type="button"
+                      onClick={() => onSelect(exam)}
+                      aria-label={`${bangla} পরীক্ষা শুরু করুন`}
+                      className="inline-flex shrink-0 items-center gap-2 rounded-lg border border-[rgb(36,109,115)] p-2.5 text-sm font-semibold text-[rgb(36,109,115)] transition-colors hover:bg-[rgb(36,109,115)] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[rgb(36,109,115)] sm:px-4 sm:py-2"
+                    >
+                      <span className="max-sm:hidden">শুরু করুন</span>
+                      <ArrowIcon className="h-4 w-4" />
+                    </button>
+                  ) : (
+                    <span className="shrink-0 text-sm text-[#66727d]">শীঘ্রই আসছে</span>
+                  )}
+                </li>
+              ))}
+            </ul>
+            {occupationResults.length > occupationCount && (
+              <button
+                type="button"
+                onClick={() => setOccupationCount((count) => count + PAGE_SIZE)}
+                className="mx-auto mt-6 block rounded-xl border border-[#d7dfd9] bg-white px-6 py-3 text-sm font-semibold text-[#123d3b] transition hover:border-[rgb(36,109,115)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[rgb(36,109,115)]"
+              >
+                আরও পেশা দেখুন ({toBn(occupationResults.length - occupationCount)}টি বাকি)
+              </button>
+            )}
           </div>
         )}
       </section>
@@ -290,6 +365,9 @@ function CategorySelect({ categories, onSelect }) {
         <div className="border-t border-white/10">
           <div className="mx-auto flex w-full max-w-7xl flex-wrap items-center justify-between gap-2 px-5 py-4 text-xs text-white/60 sm:px-8">
             <span>© {new Date().getFullYear()} স্কিল ভেরিফিকেশন ট্রেনিং সেন্টার</span>
+            <Link className="underline underline-offset-4 hover:text-white" to="/image-credits">
+              ছবির কৃতজ্ঞতা
+            </Link>
             <span>
               Takamol MCQ · Developed by <span className="font-semibold text-[#f2c15b]">Morshed Siam</span>
             </span>

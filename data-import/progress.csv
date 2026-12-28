@@ -1,0 +1,166 @@
+trade_id,trade_name,status,question_count,picture_count
+159,Load and unload workers,locked,123,69
+160,Offices and Facilities Cleaning Workers,locked,102,20
+169,Packaging Workers,locked,109,0
+29,Kitchen Workers,locked,102,0
+52,Car Drivers,locked,107,0
+165,Warehouse Worker,locked,105,0
+209,Vehicle Cleaning and Washing Workers,locked,103,0
+208,Port worker,locked,105,0
+49,Scaffold Laborer,locked,104,0
+50,Barber,locked,105,0
+149,Laundry and Ironing,locked,100,0
+161,Garden clean workers,locked,100,0
+163,Hospital Cleaner,locked,54,0
+74,Construction Worker,locked,102,0
+75,Constructing Worker,locked,52,0
+211,Water Tanks Cleaner,locked,105,0
+218,Landscaping worker,locked,100,0
+156,Manufacturing Officer,locked,15,0
+54,Hospitality and Food Services,locked,30,0
+153,Fast Food Preparation,locked,102,0
+56,Minitruck Drivers,locked,102,0
+68,Motorcycle Driver,locked,209,0
+220,Cranes Worker,locked,44,0
+173,Farm worker,locked,110,0
+37,Builders,todo,0,0
+2,Construction and Building,todo,0,0
+4,Construction formwork Carpenter,todo,0,0
+5,Plasterer,todo,0,0
+6,Painting,todo,0,0
+36,Tile setter,todo,0,0
+63,Concrete,todo,0,0
+66,Gypsum Worker,todo,0,0
+15,Carpentry,todo,0,0
+48,Stone mason,todo,0,0
+154,Road Maintenance Workers,todo,0,0
+21,Drilling and excavating,todo,0,0
+158,Drilling Workers,todo,0,0
+205,Structural Steelworker,todo,0,0
+241,Mining and Drilling and Construction Machinery,todo,0,0
+236,Building Insulation,todo,0,0
+34,Building Electrician,todo,0,0
+71,Power Lines Operator,todo,0,0
+41,Power Cable Connector,todo,0,0
+183,Electrical Craftsperson,todo,0,0
+45,Electrical Mechanic,todo,0,0
+40,Electrical Devices Maintenance Technician,todo,0,0
+14,Auto Electrician,todo,0,0
+13,Electronic Telecom,todo,0,0
+35,Plumber,todo,0,0
+38,Pipe Installer,todo,0,0
+11,Welding,todo,0,0
+182,Manual Welder,todo,0,0
+203,Sheet Metalworker,todo,0,0
+191,Plate Worker,todo,0,0
+155,Workshop Worker,todo,0,0
+39,Blacksmith,todo,0,0
+10,Automotive Mechanics,todo,0,0
+42,Auto Mechanic,todo,0,0
+28,Mechanical,todo,0,0
+18,Machine repair,todo,0,0
+186,Mechanical Technician,todo,0,0
+44,Heavy Equipment Technician,todo,0,0
+19,Automotive Primary Service,todo,0,0
+30,Car body Repair,todo,0,0
+43,Auto plumber,todo,0,0
+215,Vehicle Spray Painter,todo,0,0
+47,HVAC Mechanic,todo,0,0
+12,Heating Ventilation and Air Conditioning,todo,0,0
+196,Machinist,todo,0,0
+198,Machine Operator,todo,0,0
+3,Blacksmithing,todo,0,0
+60,Truck Drivers,todo,0,0
+55,Heavy Truck Drivers,todo,0,0
+73,Trailer Truck Driver,todo,0,0
+51,Bus Driver,todo,0,0
+72,Taxi Driver,todo,0,0
+210,Forklift driver,todo,0,0
+166,Transport Car Workers,todo,0,0
+53,Chefs,todo,0,0
+62,Butchering,todo,0,0
+164,Barista,todo,0,0
+61,Bakery and Pastries,todo,0,0
+247,Food Production Machinery,todo,0,0
+254,Food Crafts and Production,todo,0,0
+162,Street Clean Workers,todo,0,0
+176,Worker of lining oil and gas wells,todo,0,0
+222,Office Administration,todo,0,0
+223,Financial Operations,todo,0,0
+225,Customer Services and Reception,todo,0,0
+226,Sales and Retail,todo,0,0
+238,Printing Trades,todo,0,0
+239,Leather and Upholstery and Footwear,todo,0,0
+240,Specialist Field Services,todo,0,0
+237,Aircraft and Rail and Marine Maintenance,todo,0,0
+234,Livestock and Poultry Farming,todo,0,0
+233,Agriculture and Horticulture,todo,0,0
+232,Security and Safety,todo,0,0
+231,Childcare and Educational and Social Support,todo,0,0
+230,Animal Care and Training,todo,0,0
+229,Domestic and Personal Services,todo,0,0
+228,Personal Care and Beauty,todo,0,0
+224,Logistics and Supply Chain,todo,0,0
+251,Marine and Crane Operations,todo,0,0
+252,Cleaning and Support Services,todo,0,0
+246,Leather and Footwear Machinery,todo,0,0
+249,Boilers and Turbines and Specialist Machinery,todo,0,0
+248,Materials Processing Machinery,todo,0,0
+242,Metal and Chemical and Pharma Machine Operation,todo,0,0
+243,Rubber and Plastics Machinery,todo,0,0
+244,Paper and Cardboard Machinery,todo,0,0
+245,Textile Machinery,todo,0,0
+250,Rail Transport Operations,todo,0,0
+227,Hospitality and Travel and Tourism,todo,0,0
+253,Product Assembly,todo,0,0
+212,Crane Operator,todo,0,0
+175,Poultry and birds farm worker,todo,0,0
+174,Oil and gas production machinery operator,todo,0,0
+213,Thermal Insulation Technician,todo,0,0
+217,Cranes Coordinator,todo,0,0
+219,Disabled Persons Care Assistant,todo,0,0
+255,Craft Artisan Trades,todo,0,0
+172,Hotel housekeeper,todo,0,0
+214,Plastic and Metal products assembling worker,todo,0,0
+235,Forestry and Fisheries and Natural Resources,todo,0,0
+216,Goldsmith,todo,0,0
+181,Administrative Assistant,todo,0,0
+58,Sellers,todo,0,0
+65,Gas Station Attendant,todo,0,0
+59,Tailoring,todo,0,0
+57,Facade and Roof Cleaning,todo,0,0
+67,Hairdresser,todo,0,0
+69,Nail Care Specialist,todo,0,0
+26,Mining,todo,0,0
+170,Labeling worker,todo,0,0
+157,Unique Occupation Workers,todo,0,0
+46,Furniture Carpenter,todo,0,0
+177,Sanitation cleaner,todo,0,0
+64,Furniture Assembling Worker,todo,0,0
+70,Pipe and Boiler Insulation Worker,todo,0,0
+168,Packaging the Shelves Worker,todo,0,0
+171,Quality Controller,todo,0,0
+7,Tilling,todo,0,0
+8,Blacksmith construction,todo,0,0
+1,Electrician,todo,0,0
+184,Electrical Technician,todo,0,0
+9,Plumbing,todo,0,0
+194,Pipe and Fitting Assembling Technician,todo,0,0
+195,Facilities Maintenance Fitter,todo,0,0
+199,Automated Mechanized Welder,todo,0,0
+206,Welding Assistant,todo,0,0
+204,Pipe and Tube Fabricator,todo,0,0
+185,Mechanical Craftsperson,todo,0,0
+197,Machine Tool Technician,todo,0,0
+201,CNC Machinist,todo,0,0
+202,CNC Machine Operator,todo,0,0
+190,Fitting and Assembly Technician,todo,0,0
+187,Building Maintenance Technician,todo,0,0
+188,Facilities Maintenance Craftsperson,todo,0,0
+189,Facilities Maintenance Technician,todo,0,0
+16,Manufacture and processing of metals,todo,0,0
+207,Instrument Technician,todo,0,0
+192,Instrument Craftsperson,todo,0,0
+193,HSE Advisor,todo,0,0
+200,Production Assembler,todo,0,0
+27,Stone Crushers,todo,0,0

@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { Navigate, Route, Routes, useNavigate, useParams } from 'react-router-dom';
 import CategorySelect from './components/CategorySelect';
 import ExamStartModal from './components/ExamStartModal';
@@ -10,6 +10,9 @@ import QuestionFooter from './components/QuestionFooter';
 import QuizFooter from './components/QuizFooter';
 import ResultScreen from './components/ResultScreen';
 import useCategories from './lib/useCategories';
+import { loadTradeQuestions } from './lib/tradeExam';
+
+const ImageCredits = lazy(() => import('./components/ImageCredits'));
 
 function getExamDurationSeconds(questionCount = 15) {
   return (questionCount || 15) * 2 * 60;
@@ -51,6 +54,30 @@ function getRandomQuestions(bank, questionCount = 15, shouldShuffleOptions = fal
 function ExamSetupRoute({ categories, loading, onStart, onBack }) {
   const { categoryId } = useParams();
   const category = categories.find((item) => item.id === categoryId);
+  const tradeId = category?.tradeId;
+  // A new trade's questions are downloaded here, when its exam is opened. Other categories already have theirs.
+  const [trade, setTrade] = useState({ id: null, questions: null, failed: false });
+
+  const [attempt, setAttempt] = useState(0);
+
+  useEffect(() => {
+    if (!tradeId) return undefined;
+    let active = true;
+    loadTradeQuestions(tradeId).then(
+      (questions) => active && setTrade({ id: tradeId, questions, failed: false }),
+      (error) => {
+        console.warn('Could not load the exam questions:', error);
+        if (active) setTrade({ id: tradeId, questions: null, failed: true });
+      },
+    );
+    return () => {
+      active = false;
+    };
+  }, [tradeId, attempt]);
+
+  let status = 'ready';
+  if (tradeId && trade.id !== tradeId) status = 'loading';
+  else if (tradeId && trade.failed) status = 'failed';
 
   if (!category) {
     // A section added in the admin panel may only exist in the list that is still downloading.
@@ -63,7 +90,12 @@ function ExamSetupRoute({ categories, loading, onStart, onBack }) {
       <CategorySelect categories={categories} onSelect={() => {}} />
       <ExamStartModal
         category={category}
-        onStart={(name) => onStart(category, name)}
+        status={status}
+        onRetry={() => {
+          setTrade({ id: null, questions: null, failed: false });
+          setAttempt((count) => count + 1);
+        }}
+        onStart={(name) => onStart(tradeId ? { ...category, questions: trade.questions } : category, name)}
         onBack={onBack}
       />
     </>
@@ -104,7 +136,7 @@ function ExamRoute({
   const examDurationSeconds = getExamDurationSeconds(categoryQuestionCount);
 
   return (
-    <main className="h-screen w-full overflow-hidden bg-[#eef6f6] p-0">
+    <main className="h-screen w-full overflow-hidden supports-[height:100dvh]:h-dvh bg-[#eef6f6] p-0">
       <section className="flex h-full min-h-0 w-full flex-col">
         <div className="shrink-0">
           <ExamHeader
@@ -127,7 +159,7 @@ function ExamRoute({
           />
           <div className="flex min-h-0 min-w-0 flex-col">
             <div className="flex min-h-0 min-w-0 flex-1 flex-col">
-              <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-4 max-[600px]:p-2">
+              <div key={currentQuestion} className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-4 max-[600px]:p-2">
                 <QuestionCard
                   question={question}
                   questionNumber={currentQuestion + 1}
@@ -388,6 +420,14 @@ function App() {
               onRestart: restartQuiz,
             }}
           />
+        )}
+      />
+      <Route
+        path="/image-credits"
+        element={(
+          <Suspense fallback={null}>
+            <ImageCredits />
+          </Suspense>
         )}
       />
       <Route path="*" element={<Navigate to="/" replace />} />

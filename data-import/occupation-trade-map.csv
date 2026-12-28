@@ -1,0 +1,652 @@
+no,english_name,trade_id,confidence
+1,Accounting Clerk,223,high
+2,Acoustic Insulation Technician,236,high
+3,Administrative Assistant,181,high
+4,Agal Tailor,59,high
+5,A glazier,2,low
+6,Agricultural Driver,233,low
+7,Agricultural equipment mechanic,44,low
+8,Agricultural Equipment Operator,233,low
+9,Agricultural Tractor Driver,233,low
+10,Aircraft cleaning worker,252,high
+11,Aircraft collector,237,high
+12,Aircraft Electrician,237,high
+13,Aircraft Electronics Technician,237,high
+14,Aircraft engine mechanic,237,high
+15,Aircraft Technician,237,high
+16,Airframe repair mechanic,237,high
+17,Algae Farmer,235,low
+18,Ambulance Driver,52,low
+19,An Arborist,235,low
+20,Animal Breeder For Self-Sufficiency,234,high
+21,Animal cart Worker,230,low
+22,Animal farm worker,234,high
+23,Animal Raiser,234,high
+24,Animal Trainer,230,high
+25,Aquatic Farm Fisher,235,high
+26,Archive Clerk,222,high
+27,A sharpener and a metal tool grinder,198,low
+28,Asphalt equipment operator,241,high
+29,Asphalting worker,154,high
+30,Asphalt roofing agent and synthetic components,236,low
+31,Auto Electrician,14,high
+32,Auto Glazier,30,low
+33,Automatic loom operator,245,high
+34,Auto Mechanic,42,high
+35,Auto plumber,43,high
+36,Babysitter,231,high
+37,Bag finishing machine operator,246,low
+38,Baker,61,high
+39,Bakery and Confectionery Production Machine Operator,247,high
+40,Balloon making Machine Operator,243,high
+41,Barber,50,high
+42,Barista,164,high
+43,Beekeeper,234,low
+44,Bicycle Assembly Worker,253,high
+45,Bicycle Repairer,240,low
+46,Bill distributer,224,low
+47,Bird Breeder,234,high
+48,Bird Trainer,230,high
+49,Blacksmith,39,high
+50,boiler smith,191,low
+51,Book Sewer,238,high
+52,Brick mason,37,low
+53,Builder,37,high
+54,Building Electrician,34,high
+55,Building Facade Cleaner,57,high
+56,Build stacks,37,low
+57,Bulldozer Operator,241,high
+58,Bus Driver,51,high
+59,Bushmeat Hunter,235,high
+60,Bushmeat Self-Sufficient Hunter,235,high
+61,Bus Mechanic,10,high
+62,Butcher,62,high
+63,Butler,229,high
+64,Buttonhole machine operator,245,high
+65,Call Center Clerk,225,high
+66,Call Center Operator,225,high
+67,Calligrapher,255,high
+68,Camel Breeder,234,high
+69,Cameleer,230,low
+70,Cardboard Assembly Worker,253,high
+71,Cardboard manufacturing machine operator,244,high
+72,Card Labelling Machine Operator,244,low
+73,Car Driver,52,high
+74,Car parking worker,52,low
+75,Carpenter,15,high
+76,Carpet and moquette washing machine operator,149,low
+77,Carpet and rug Cleaner,252,high
+78,Carpet Manual Weaver,255,high
+79,Carpet rug and plastic flooring installer,36,low
+80,Carrier,159,low
+81,Cashier,226,high
+82,Cattle Herder,234,high
+83,Cellulose processing machine operator,244,high
+84,Cement brick production machine operator,248,high
+85,Cement production machine operator,248,high
+86,Ceramic Processing Machine Operator,248,high
+87,Chef,53,high
+88,Chef in Transportations,53,high
+89,Chemical Filling Machine Operator,242,high
+90,Chemical industry machine operator,242,high
+91,Chemical Mixing Machine Operator,242,high
+92,Chemical processing machine operator,242,high
+93,Child-Care Worker,231,high
+94,Children Caregiver,231,high
+95,Chimney cleaner,57,low
+96,Chiseler,255,low
+97,Civil Defense Rescuer,232,high
+98,Clay mason,37,low
+99,Cleaning and Housekeeping Supervisor,252,high
+100,Cleaning Worker,252,high
+101,Cloth Cutting Machine Operator,245,high
+102,Clothes Seller,226,high
+103,Coastal Fisher,235,high
+104,Coastal Fishing Boat Captain,251,low
+105,Coastguard,232,high
+106,Collector,223,low
+107,Collier,235,low
+108,Compressor mechanic,18,low
+109,Concierge,227,high
+110,Concrete Finisher,63,high
+111,Concrete Mixer Driver,60,low
+112,Concrete Mix Worker,63,high
+113,Concrete production machine operator,248,high
+114,Confectioner,61,high
+115,Constructing Worker,75,high
+116,Construction formwork Carpenter,4,high
+117,Construction Worker,74,high
+118,Copper Blacksmith,39,low
+119,Correspondence Clerk,222,high
+120,Correspondence Writer,222,high
+121,Cosmetician,228,high
+122,Cosmetics and Toiletries Seller,226,high
+123,Cosmetics production machine operator,242,high
+124,Cottage Cheese Manufacture,254,high
+125,Cotton ginning machine operator,245,high
+126,Craftsman of wooden products,255,high
+127,Crane Operator,212,high
+128,Cranes Coordinator,217,high
+129,Cranes Worker,220,high
+130,Crops Farmer,233,high
+131,Crustacean Farmers,235,high
+132,Crustacean Fisher,235,high
+133,Crustacean Self-Sufficient Fisher,235,high
+134,Currency Exchange Clerk,223,high
+135,Curtain washer,149,high
+136,Customer Complaints Clerk,225,high
+137,Customer Data Entry Clerk,225,high
+138,Customer Service Center Inquiry Clerk,225,high
+139,Customs Categorizer,224,high
+140,Dairy machine operator,247,high
+141,Dairy Products Makers,254,high
+142,Data Auditor,222,high
+143,Data Collector,222,high
+144,Data Encoder,222,high
+145,Data Encoders/Decoder,222,high
+146,Data Entry Clerk,222,high
+147,Date seed sorting machine operator,247,high
+148,Dates fumigator operator,247,low
+149,Dates Production Machine Operator,247,high
+150,Decorative Painter,6,high
+151,demolition worker,2,low
+152,Digital Dealer,226,low
+153,Direct Seller,226,high
+154,Disabled Persons-Care Assistant,219,high
+155,Distributor of leaflets,226,low
+156,Diver,251,low
+157,Dock worker,208,high
+158,Document Restorer,255,low
+159,Drilling and shell carpenter,4,low
+160,Drilling Rig Electrician,183,low
+161,Drilling Worker,158,high
+162,Driving Instructor,52,low
+163,Edible Oil Products Machine Operator,247,high
+164,Elderly-Care Assistant,219,low
+165,Electrical Devices Maintenance Technician,40,high
+166,Electrical Equipment Assembler,253,high
+167,Electrical Mechanic,45,high
+168,Electrical transformer assembly,253,high
+169,Electric Devices Assembler,253,high
+170,Electronic equipment collector,253,high
+171,electronic equipment mechanic,13,low
+172,Electronic Exchange Assembler,253,high
+173,Electronic Mechanical Equipment Assembler,253,high
+174,Elevator mechanic,186,low
+175,Embroidery machine operator,245,high
+176,Embroidery Worker,255,high
+177,Engine assembly,253,high
+178,Exhibitor,226,low
+179,Explosives production machine operator,242,high
+180,Extinguishing Worker,232,high
+181,Fabric Aging Machine Operator,245,high
+182,Fabric rolling machine operator,245,high
+183,Fabric washing machine operator,245,high
+184,Fake Flower Manufacturer,255,high
+185,Falcon Breeder,234,high
+186,Falcon Trainer,230,high
+187,Farmer of Corps & Animal Self-Sufficient Farm,233,high
+188,Farm Supervisor,233,low
+189,Farm worker,173,high
+190,Farm worker for agricultural and animal production,173,high
+191,Farm worker for pest treatment,233,low
+192,Fashion Guide,226,low
+193,Fast food maker,153,high
+194,Fertilizer production machine operator,242,high
+195,Fiber bundling and bundling agent,245,low
+196,Field Survey Clerk,222,high
+197,Filling Machine Operator,242,low
+198,Financial Clerk,223,high
+199,Firewood collector,235,high
+200,First Aid Assistant,232,low
+201,Fish and crustacean processing machine operator,247,high
+202,Fish Farmer,235,high
+203,Fish farm worker,235,high
+204,Fishing Net Weaver,255,high
+205,Fishing Vessel Captain,251,low
+206,Fishing Worker,235,high
+207,Fishkeeper,235,low
+208,Fishmonger,226,low
+209,Flame cutting machine operator,242,low
+210,Flowers Coordinator,255,low
+211,Food and Beverage Seller,226,high
+212,Food & Beverages Classifier,254,low
+213,Food & Beverage's Counter Server,54,high
+214,Food & Beverages Taster,254,low
+215,Food drying machine operator,247,high
+216,Food Peddler,226,high
+217,Food sterilization machine operator,247,high
+218,Forest fire fighting worker,232,high
+219,Forests Farmer,235,high
+220,Forest worker,235,high
+221,Forged press blacksmith,3,low
+222,Forklift driver,210,high
+223,Fruits and Vegetables processing Machine Operator,247,high
+224,Fruits & Vegetables Preserver,254,high
+225,Fundraiser,223,low
+226,Funeral Director,229,low
+227,Fur Clothing & Bisht Tailor,59,high
+228,Furniture Assembling Worker,64,high
+229,Furniture Carpenter,46,high
+230,Furniture Seller,226,high
+231,Garbage Truck Driver,60,high
+232,garden clean worker,161,high
+233,Garment Patternmaker,59,high
+234,Gas Station Attendant,65,high
+235,Gemstone Installer,216,high
+236,Genuine Leather Processor,239,high
+237,Ghee Manufacturer,254,high
+238,glass,255,low
+239,Glass Blowing Machine Operator,248,high
+240,Glass Finisher,255,high
+241,Glass finishing machine operator,248,high
+242,Glass making machine operator,248,high
+243,Glass melting furnace operator,248,high
+244,Glass plate forming machine operator,248,high
+245,Goldsmith,216,high
+246,Government Relations Clerk,222,high
+247,Grader Operator,241,high
+248,Grain Farmer,233,high
+249,Grain mill machine operator,247,high
+250,Grain Products Machine Operator,247,high
+251,Graves worker,229,low
+252,Greenhouses Planter,233,high
+253,Green Spaces Farmer,233,low
+254,Grocer,226,high
+255,Groom,230,high
+256,Guard of Natural Reserve,232,high
+257,Guard of Pedestrian Walkway,232,high
+258,Guest House keeper,227,high
+259,Gypsum Worker,66,high
+260,Haddad blades,3,low
+261,Hairdresser,67,high
+262,Hardwood floor installer,15,low
+263,Hatching worker,175,low
+264,Health Club Attendant,228,low
+265,Heavy Equipment Mechanic,44,high
+266,Heavy truck Driver,55,high
+267,Heavy Vehicle Driving Instructor,55,low
+268,Helmsman,251,high
+269,High Seas Fisher,235,high
+270,Horses Breeder,234,high
+271,Horticultural Farmer,233,high
+272,Hospital Admission Clerk,225,high
+273,Hospital Cleaner,163,high
+274,Hotel housekeeper,172,high
+275,Hotel Receptionist,227,high
+276,House Food Chef,53,low
+277,Household Patient-Care Assistant,219,low
+278,Housekeeping Worker,172,low
+279,Human Resources Clerk,222,high
+280,HVAC mechanic,47,high
+281,ICT Lines Installer,240,low
+282,ICT Services Technician,240,low
+283,Incense & Perfume Maker,255,high
+284,Inflatable Musical Instruments Maker & Repairer,255,high
+285,Inquiry Clerk,225,high
+286,Insurance Clerk,223,high
+287,Inventory Clerk,224,high
+288,Ironer,149,high
+289,Ironing machine operator,149,high
+290,Iron press machine operator,149,low
+291,Janitor,160,high
+292,Jewelry Seller,226,high
+293,Kitchen Worker,29,high
+294,knitter,255,low
+295,Knitting Machine Operator,245,high
+296,Labeling worker,170,high
+297,Label Printing Machine Operator,238,low
+298,Land Reservation Host,227,high
+299,Landscaping worker,218,high
+300,lathe operator,196,low
+301,Laundry and linen machine operator,149,high
+302,Laundryman,149,high
+303,Leather and fur dyeing machine operator,246,high
+304,Leather and fur processing machine operator,246,high
+305,Leather cleaning tub operator,246,high
+306,Leather Craft Worker,239,high
+307,Leather drying ovens operator,246,high
+308,Leather Goods Manufacturer,239,high
+309,Leather polishing machine operator,246,high
+310,Leather pulling and tightening machine operator,246,high
+311,Leather shaving machine operator,246,high
+312,Leather tanning machine operator,246,high
+313,Library Clerk,222,high
+314,Lifeguard,232,high
+315,Light equipment mechanic,28,low
+316,Lingerie Female Seller,226,high
+317,Load and Unload Worker,159,high
+318,Loader Operator,241,high
+319,Locksmith,240,high
+320,locomotive driver,250,high
+321,lumberjack,235,high
+322,Machine collector of self-sale,223,low
+323,Mail Distributor,224,high
+324,Mail Operations Supervisor,224,high
+325,Mail Sorter,224,high
+326,Manufacturing Officer,156,high
+327,MAPs Grower,233,high
+328,Market Seller,226,high
+329,Mattress Maker,239,high
+330,Meal Maker For a Food Cart,153,low
+331,Measuring Instruments Repairer,240,low
+332,Meat processing machine operator,247,high
+333,Mechanical Equipment Assembler,253,high
+334,Mechanical hammer smith,3,low
+335,Medical device collector,253,high
+336,Medical Imaging Assistant,240,low
+337,Men's Clothing Tailor,59,high
+338,messenger,222,low
+339,Metal casting machine operator,242,high
+340,Metal Coating Machine Operator,242,high
+341,Metal Construction Assembler,205,low
+342,Metal finishing machine operator,242,high
+343,Metal forging machine operator,242,high
+344,Meter reader,240,high
+345,Metro Driver,250,high
+346,Microfilm Clerk,222,high
+347,Military Tailor,59,high
+348,Milkmaid,234,high
+349,Miner,26,high
+350,Mine roofing installer,26,low
+351,Mining equipment mechanic,44,high
+352,Mining worker,26,high
+353,Minitruck driver,56,high
+354,Mixed Crops Grower,233,high
+355,Mobile irrigation equipment operator,233,high
+356,Mobile pest spraying equipment operator,233,high
+357,Mobile Vehicle Washing worker,209,high
+358,Model,226,low
+359,Mortician,229,high
+360,mosaic composite,36,high
+361,Mosaic molding agent,36,low
+362,Mosque Caretaker,252,low
+363,Motorcycle Driver,68,high
+364,Motorcycle mechanic,10,low
+365,Mushroom Cultivator,233,high
+366,Nail Care Specialist,69,high
+367,Naval Construction Diver,251,low
+368,Newspaper Seller,226,high
+369,NMVs Repairer,240,low
+370,Nursery Farmer,233,high
+371,Nursery worker,233,low
+372,Offices and Facilities Cleaning Worker,160,high
+373,Offset Printing Plates Maker,238,high
+374,Oil and gas production machinery operator,174,high
+375,Operator of bags production machine,244,low
+376,Operator of Button Mounting Machine,245,high
+377,Operator of Hide and flesh cleaning machine,246,high
+378,Operator of oil and gas well drilling machines,241,high
+379,Operator of Railway Signals,250,high
+380,Operator of stone and metal products production machine,248,high
+381,Operator of textile drying ovens,245,high
+382,Operator of thread finishing machine,245,high
+383,Operator of Water Well Drilling Machines,241,high
+384,Operator of well pump,249,high
+385,Operator of winding machine,245,high
+386,Optical Instruments Repairer,240,high
+387,Ore Mineral Mill Operator,248,high
+388,Ostrich Breeder,234,high
+389,Oyster Diver,235,high
+390,Packaging worker,169,high
+391,Packing Machine Operator,169,low
+392,Packing the shelves worker,168,high
+393,Painter,6,high
+394,Paint production machine operator,242,high
+395,Palms Grower,233,high
+396,Pantry Chef,53,high
+397,Paper cutting machine operator,244,high
+398,Paper Drying Machine Operator,244,high
+399,Paper finishing machine operator,244,high
+400,Paper Forming Machine Operator,244,high
+401,Paper lining machine operator,244,high
+402,Paper manufacturing machine operator,244,high
+403,Paper processing machine operator,244,high
+404,Paper pulp machine operator,244,high
+405,Parcel Post Clerk,224,high
+406,Pasture Farmer,233,high
+407,Pastures worker,234,low
+408,Patient-Care Assistant,219,high
+409,Patient Receptionist,225,high
+410,Peddler,226,high
+411,Peddler-Green Grocer,226,high
+412,Percussion Musical Instruments Maker & Repairer,255,high
+413,Perfume Seller,226,high
+414,Personal Assistant,222,high
+415,Personal Guard,232,high
+416,Pest Control Worker,252,low
+417,Pet Birds Breeder,234,high
+418,Pharmaceutical production machine operator,242,high
+419,Phlebotomist,240,low
+420,Photocopier production machine operator,238,low
+421,Piano Tuner,255,high
+422,Pipe and Boiler Insulation Worker,70,high
+423,Pipe installer,38,high
+424,Plaiting machine operator,245,high
+425,Plant Leaf Products Machine Operator,247,low
+426,Plasterer,5,high
+427,Plastic and Metal products assembling worker,214,high
+428,Plastic Mixing Machine Operator,243,high
+429,Plastic molding machine operator,243,high
+430,Plastic product finishing machine operator,243,high
+431,Plastic products manufacturing machinery operator,243,high
+432,Plastics manufacturing machinery operator,243,high
+433,Plumber,35,high
+434,Policeman,232,high
+435,Port Worker,208,high
+436,Pottery and Ceramics Maker,255,high
+437,Pottery & Ceramics Molds Maker,255,high
+438,Poultry and birds farm worker,175,high
+439,Poultry Breeder,234,high
+440,Power Cable Connector,41,high
+441,Power Distribution Boards Assembler,253,high
+442,Power Lines Operator,71,high
+443,Precision instrument repairer,240,high
+444,Printing and binding finisher,238,high
+445,Printing machine operator,238,high
+446,Printing Technician and Proofreader,238,high
+447,Print processing technician,238,high
+448,Prison Guard,232,high
+449,Private Car Driver - Musaned,52,high
+450,Product Coordinator,224,low
+451,Production Clerk,222,high
+452,Product sorting worker,169,low
+453,Products Spray Painter,6,low
+454,Product tester and appraiser,171,high
+455,Programmable knitting machine operator,245,high
+456,Pulp Processing Machine Operator,244,high
+457,Quality Controller,171,high
+458,Readymix concrete construction,63,high
+459,Receptionist,225,high
+460,Refrigeration assembler,253,high
+461,Refrigeration mechanic,12,low
+462,Registry Clerk,222,high
+463,Reserve Animal Keeper,230,high
+464,Residence Supervisor,227,low
+465,Riveting worker,205,low
+466,Road maintenance worker,154,high
+467,Road roller operator,241,high
+468,Rolling machine operator,242,low
+469,Roofing Sheet metal worker,203,low
+470,Roofs Cleaner,57,high
+471,Roof slate and tiles worker,36,low
+472,Rope Splicing Machine Operator,245,low
+473,Rubber Forming Machine Operator,243,high
+474,Rubber lamination machine operator,243,high
+475,Rubber processing machine operator,243,high
+476,Rubber product manufacturing machine operator,243,high
+477,Rubber Products Assembly Worker,253,high
+478,Rubber tire making machine operator,243,high
+479,Sailor,251,high
+480,Salary Clerk,223,high
+481,Sanitation cleaner,177,high
+482,Scaffold Laborer,49,high
+483,Secretary,222,high
+484,Security Cameras Observer,232,high
+485,Security Guard,232,high
+486,Seeds Farmer,233,high
+487,Self-Sufficient Corps Farmer,233,high
+488,Self-Sufficient Fisher,235,high
+489,Seller,58,high
+490,Seller of Agricultural Supplies,226,high
+491,Seller of Building Materials,226,high
+492,Seller of Flowers and Plants,226,high
+493,Seller of Fuelwood and Coal,226,high
+494,Seller of Gas Cylinders,226,high
+495,Seller of Household Appliances and Tools,226,high
+496,Seller of Musical Instruments,226,high
+497,Seller of Vehicles Spare Parts,226,high
+498,Seller of Vehicles Supplies,226,high
+499,Servant,229,high
+500,Sewing and Knitting Supplies Seller,226,high
+501,Sewing machine operator,245,high
+502,Sharia Sanctions Executor,232,low
+503,Shearer,234,high
+504,Ship carpenter,15,low
+505,Ship cleaning worker,252,high
+506,Ship equipment operator,251,high
+507,Ship mechanic,237,high
+508,Shipping Clerk,224,high
+509,Ships electric,237,high
+510,Shoemaker,239,high
+511,Shoe polisher,239,low
+512,Shoe production machine operator,246,high
+513,Shoes and Bags Seller,226,high
+514,Shoes finishing machine operator,246,high
+515,Shop Monitor,226,high
+516,Shorthand Writer,222,high
+517,Sifting machine operator,248,low
+518,Silicon Wafer Production Machine Operator,248,low
+519,Silkscreen Printing Maker,238,high
+520,Silkworm Rearer,234,low
+521,Skin Care Specialist,228,high
+522,Slaughterer,62,high
+523,Soil samples collector,240,low
+524,Spice Seller,226,high
+525,Spinner,255,low
+526,Spray Painter,6,low
+527,Stable hand,230,high
+528,Stableman,230,high
+529,stained glass,255,high
+530,Stall seller,226,high
+531,Steam Boilers Operator,249,high
+532,Steam Generator Operator,249,high
+533,Stock Farmer,234,high
+534,Stone and marble lathe operator,248,high
+535,Stone mason,48,high
+536,Stone processing machine operator,248,high
+537,Storekeeper,226,low
+538,Store Keeper,165,low
+539,Street clean worker,162,high
+540,String Musical Instruments Maker & Repairer,255,high
+541,Subsistence Wild Fruits and Plants Collector,235,high
+542,Sugar production machine operator,247,high
+543,Sweets Maker,61,high
+544,Swimming pool cleaner,252,high
+545,Synthetic Fibers processing Machine Operator,245,high
+546,Tailor,59,high
+547,Tank Truck,60,low
+548,Tanner,239,high
+549,Taxidermist,255,high
+550,Taxi Driver,72,high
+551,Teacher Assistant,231,high
+552,Telephone Communication Clerk,225,high
+553,Telephone Exchange Operator,225,high
+554,Teleseller,226,high
+555,Teller,223,high
+556,Tents Making Machine Operator,245,high
+557,Textile bleaching machine operator,245,high
+558,Textile cutting model drawing machine operator,245,high
+559,Textile dyeing machine operator,245,high
+560,Textile finishing machine operator,245,high
+561,Textile Handicraft Worker,255,high
+562,Textile Machine Operator,245,high
+563,Textile Product Assembly Worker,253,high
+564,Textile Seller,226,high
+565,Thermal Insulation Technician,213,high
+566,Thread processing machine operator,245,high
+567,Thread Twisting Machine Operator,245,high
+568,Ticket Clerk,227,high
+569,Ticket Seller,227,high
+570,Tile cleaning worker,252,high
+571,Tile Finishing Machine Operator,248,high
+572,Tile setter,36,high
+573,Timber and mud roofing worker,37,low
+574,Tinsmith,203,high
+575,Tire Installer,19,high
+576,Tobacco Products Manufacturer,254,low
+577,Tobacco Products Preparer,254,low
+578,Tool and kit maker,196,low
+579,Torrents measurement officer,240,low
+580,Tower Crane Operator,212,high
+581,Trailer Truck Driver,73,high
+582,Train brake operator,250,high
+583,Train cleaning worker,252,high
+584,Train Driver,250,high
+585,Train Electrician,237,high
+586,Train mechanic,237,high
+587,Trains converters Operator,250,high
+588,Train & Vehicle Yard Observer,250,high
+589,Tram Driver,250,high
+590,Transcriber,222,high
+591,Transmissions Assembler,253,high
+592,Transportation Operations Clerk,224,high
+593,Transport car worker,166,high
+594,Trees Grafting Planter,233,high
+595,Tree & Shrubs Planter,233,high
+596,Truck Driver,60,high
+597,Turbine Actuator,249,high
+598,Underwater welder,182,low
+599,Unique Occupation Worker,157,high
+600,Upholsterer,239,high
+601,Used tires reconstruction worker,243,low
+602,Valet Parking Attendant,52,low
+603,Varnish painter,6,high
+604,Vegetables Farmer,233,high
+605,Vegetoanimal Production Farmer,233,high
+606,Vehicle Assembler,253,high
+607,Vehicle Cleaner,209,high
+608,Vehicles Lessor,226,low
+609,Vehicles Oiler and Greaser,19,high
+610,Vehicle Spray Painter,215,high
+611,Vehicles Seller,226,high
+612,Veneer making machine operator,248,high
+613,Waiter,54,high
+614,Wallpaper Hanger,6,low
+615,Warehouse Worker,165,high
+616,Waste collector,162,low
+617,Waste sorter,252,low
+618,Watch Repairer,240,high
+619,Watch Seller,226,high
+620,Water Boiler Operator,249,high
+621,Water collector,229,low
+622,Waterproofing Technician,236,high
+623,Water Pump Operator,249,high
+624,Water Tanks Cleaner,211,high
+625,Wax Maker,255,high
+626,Weapons maker,255,low
+627,"Weaving Canes, Bamboo, Fronds & Wicker Artificer",255,high
+628,Welder,11,high
+629,Wheelbarrow worker,159,low
+630,Wheelchair Repairer,240,high
+631,Winch Operator,251,high
+632,Windows cleaner,57,high
+633,Women's Clothing Tailor,59,high
+634,Wood cutting machine operator,248,high
+635,Wood Dovetail Machine Operator,248,high
+636,Wood Drying Oven Operator,248,high
+637,Wooden formwork carpenter,4,high
+638,Wood planing machine operator,248,high
+639,Wood Press Machine Operator,248,high
+640,Wood Processor,15,low
+641,Wood Product Manufacturing Machine Operator,248,high
+642,Wood saw operator,248,high
+643,Wood Shaping Machine Operator,248,high
+644,Woodworking Machines and Tools Operator and Preparer,248,high
+645,Worker of lining oil and gas wells,176,high
+646,Worker of Lining Water Well,21,low
+647,Worker to clean kitchen appliances,29,high
+648,Workshop Worker,155,high
+649,Yarn dyeing machine operator,245,high
+650,Yarn spinning machine operator,245,high
+651,Zookeeper,230,high

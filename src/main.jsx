@@ -7,7 +7,7 @@ import App from './App.jsx'
 if ('serviceWorker' in navigator) {
   if (import.meta.env.PROD) {
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('/sw.js').catch((error) => {
+      navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).catch((error) => {
         console.error('Offline support could not be enabled:', error)
       })
     })

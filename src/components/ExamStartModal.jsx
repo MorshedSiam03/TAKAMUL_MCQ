@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-function ExamStartModal({ category, onStart, onBack }) {
+function ExamStartModal({ category, status = 'ready', onRetry, onStart, onBack }) {
   const [candidateName, setCandidateName] = useState('স্কিল ভেরিফিকেশন ট্রেনিং সেন্টার');
   const [isClosing, setIsClosing] = useState(false);
   const [closeAction, setCloseAction] = useState(null);
@@ -13,7 +13,7 @@ function ExamStartModal({ category, onStart, onBack }) {
   function submitExamStart(event) {
     event.preventDefault();
     const trimmedName = candidateName.trim();
-    if (trimmedName && !isClosing) {
+    if (status === 'ready' && trimmedName && !isClosing) {
       closeWithAnimation(() => onStart(trimmedName));
     }
   }
@@ -60,6 +60,15 @@ function ExamStartModal({ category, onStart, onBack }) {
           />
         </label>
 
+        {status === 'failed' && (
+          <div className="mb-5 rounded-lg border border-[#e3b4a8] bg-[#fdf3f0] p-4 text-sm text-[#7c2d1e]" role="alert">
+            <p className="mb-3">প্রশ্ন লোড হয়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।</p>
+            <button className="rounded-md bg-[#7c2d1e] px-4 py-2 font-bold text-white" type="button" onClick={onRetry}>
+              আবার চেষ্টা করুন
+            </button>
+          </div>
+        )}
+
         <div className="flex items-center gap-3">
           <button
             className="min-h-14 rounded-lg border border-[rgb(36,109,115)] bg-white px-4 py-2 font-sans text-sm font-bold text-[rgb(27,82,87)] transition hover:bg-[#edf5ef] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[rgb(27,82,87)]"
@@ -72,9 +81,9 @@ function ExamStartModal({ category, onStart, onBack }) {
           <button
             className="min-h-14 flex-1 rounded-lg bg-[rgb(27,82,87)] px-4 py-3 font-sans text-base font-bold text-white shadow-[0_5px_14px_rgba(27,82,87,0.2)] transition hover:bg-[rgb(36,109,115)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[rgb(27,82,87)]"
             type="submit"
-            disabled={isClosing}
+            disabled={isClosing || status !== 'ready'}
           >
-            পরীক্ষা শুরু করুন
+            {status === 'loading' ? 'প্রশ্ন লোড হচ্ছে...' : 'পরীক্ষা শুরু করুন'}
           </button>
         </div>
       </form>

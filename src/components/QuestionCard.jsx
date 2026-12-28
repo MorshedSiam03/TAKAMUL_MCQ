@@ -1,16 +1,25 @@
+import ZoomableImage from './ZoomableImage';
+
+// New trades have questions of 70-80 words: long text is set a little smaller, with more line spacing.
+const LONG_QUESTION = 220;
+
 function QuestionCard({ question, questionNumber, selectedAnswer, onSelect }) {
   return (
     <div className="min-h-full rounded border border-[#c4dcdd] bg-[#f7fbfb] p-8 shadow-inner max-[900px]:p-6 max-[600px]:p-4">
       <p className="mb-3 font-sans text-sm font-bold text-[#5b7f82]">Question {questionNumber}</p>
-      <h2 className="mb-6 text-[clamp(18px,2.2vw,28px)] font-bold leading-snug text-[#17212b]">{question.question}</h2>
       {question.image && (
-        <img
-          className="mb-7 block max-h-[min(30vh,220px)] w-full max-w-90 border border-[#c4dcdd] bg-white object-contain"
-          src={question.image}
-          alt={question.imageAlt || 'Question device'}
-        />
+        <ZoomableImage key={question.image} src={question.image} alt={question.imageAlt || 'প্রশ্নের ছবি'} />
       )}
-      <div className="grid w-full gap-5 max-[600px]:gap-3">
+      <h2
+        className={`mb-6 w-full font-bold text-[#17212b] ${
+          question.question.length > LONG_QUESTION
+            ? 'text-[clamp(17px,1.8vw,24px)] leading-[1.7]'
+            : 'text-[clamp(18px,2.2vw,28px)] leading-snug'
+        }`}
+      >
+        {question.question}
+      </h2>
+      <div className="grid w-full gap-5 max-[600px]:gap-4">
         {question.options.map((option, index) => {
           const isSelected = selectedAnswer === index;
           const letter = String.fromCharCode(65 + index);

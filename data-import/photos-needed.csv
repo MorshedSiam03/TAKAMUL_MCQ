@@ -12,3 +12,6 @@ trade_id,trade_name,item,note
 4,Construction formwork Carpenter,Adjustable steel prop,No free picture found; asked as a text question instead
 4,Construction formwork Carpenter,H20 timber beam and fork head,No free picture found; asked as a text question instead
 4,Construction formwork Carpenter,Handheld circular saw,The only free picture with a plain background was too small (111 px); asked as a text question instead
+6,Painting,Paint spray gun with cup,Free pictures were damaged by background removal and the clean one could not be downloaded; asked as text questions instead
+6,Painting,Random orbital sander without a brand name,The unbranded free picture was too small (126 px); the picture used shows a brand name
+6,Painting,Masking tape roll without a brand name,Every usable free picture shows a brand name inside the roll

@@ -36,3 +36,6 @@ trade_id,trade_name,item,note
 15,Carpentry,Dovetail joint,The drawing found could not be downloaded and the photos had busy backgrounds; not asked
 15,Carpentry,Marking gauge,No free picture found (picture search was too busy to answer); asked as a text question instead
 15,Carpentry,Random orbital sander without a brand name,The picture used shows a brand name
+48,Stone mason,Diamond saw blade for stone,No free picture found (picture search was often too busy to answer); asked as text questions instead
+48,Stone mason,Chain hoist,No free picture found (picture search was often too busy to answer); asked as a text question instead
+48,Stone mason,Wooden mallet on a clean white background,Background removal left some grey shadow beside the handle; a cleaner one would be better

@@ -30,3 +30,9 @@ trade_id,trade_name,item,note
 66,Gypsum Worker,Cordless screwdriver or drywall screw gun without a brand name,Every clean free picture found shows a brand name; it is used
 66,Gypsum Worker,Hole saw on a clean white background,Background removal left a small shadow and a thin line on the free picture used; a cleaner one would be better
 66,Gypsum Worker,Paddle mixer for joint compound,The only free picture found had a busy background; asked as text questions instead
+15,Carpentry,Jigsaw without a brand name,The only unbranded free picture with a plain background was too small (98 px); asked as a text question instead
+15,Carpentry,Wood router,Every free picture found had a busy background; asked as text questions instead
+15,Carpentry,Handheld circular saw,No free picture with a plain background found; asked as text questions instead
+15,Carpentry,Dovetail joint,The drawing found could not be downloaded and the photos had busy backgrounds; not asked
+15,Carpentry,Marking gauge,No free picture found (picture search was too busy to answer); asked as a text question instead
+15,Carpentry,Random orbital sander without a brand name,The picture used shows a brand name

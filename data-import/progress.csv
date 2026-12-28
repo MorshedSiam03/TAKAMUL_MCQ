@@ -31,7 +31,7 @@ trade_id,trade_name,status,question_count,picture_count
 36,Tile setter,done,100,20
 63,Concrete,done,100,20
 66,Gypsum Worker,done,100,20
-15,Carpentry,todo,0,0
+15,Carpentry,done,100,20
 48,Stone mason,todo,0,0
 154,Road Maintenance Workers,todo,0,0
 21,Drilling and excavating,todo,0,0

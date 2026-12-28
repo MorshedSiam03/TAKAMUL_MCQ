@@ -54,3 +54,9 @@ trade_id,trade_name,item,note
 158,Drilling Workers,Earth auger,No free picture with a plain background found; asked as text questions instead
 158,Drilling Workers,Roller cone bit without marker lines,The clean free picture has thin label lines left after cropping; a cleaner one would be better
 158,Drilling Workers,Hole saw on a clean white background,Background removal left a small shadow and a thin line on the free picture used; a cleaner one would be better
+205,Structural Steelworker,Impact wrench,No free picture found (picture search was too busy to answer); asked as text questions instead
+205,Structural Steelworker,Torque wrench,No free picture found (picture search was too busy to answer); asked as text questions instead
+205,Structural Steelworker,"Hex bolt, nut and washer",Free picture was damaged by background removal; asked as text questions instead
+205,Structural Steelworker,Wire rope clip,Every free picture found had a busy background; not asked
+205,Structural Steelworker,I-beam cross section without labels,The free drawing has text labels and the other picture had a busy background; not asked
+205,Structural Steelworker,Center punch in a larger size,The clean free picture is small (206 px); a larger one would be better

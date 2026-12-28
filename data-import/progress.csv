@@ -37,7 +37,7 @@ trade_id,trade_name,status,question_count,picture_count
 21,Drilling and excavating,done,100,20
 158,Drilling Workers,done,100,20
 205,Structural Steelworker,done,100,20
-241,Mining and Drilling and Construction Machinery,todo,0,0
+241,Mining and Drilling and Construction Machinery,done,100,20
 236,Building Insulation,todo,0,0
 34,Building Electrician,todo,0,0
 71,Power Lines Operator,todo,0,0

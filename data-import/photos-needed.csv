@@ -60,3 +60,8 @@ trade_id,trade_name,item,note
 205,Structural Steelworker,Wire rope clip,Every free picture found had a busy background; not asked
 205,Structural Steelworker,I-beam cross section without labels,The free drawing has text labels and the other picture had a busy background; not asked
 205,Structural Steelworker,Center punch in a larger size,The clean free picture is small (206 px); a larger one would be better
+241,Mining and Drilling and Construction Machinery,Motor grader,Free pictures had busy backgrounds; asked as text questions instead
+241,Mining and Drilling and Construction Machinery,Wheel loader,No free picture found; asked as text questions instead
+241,Mining and Drilling and Construction Machinery,PDC drill bit in a larger size,The clean free picture is small (209 px); a larger one would be better
+241,Mining and Drilling and Construction Machinery,Roller cone bit without marker lines,The clean free picture has thin label lines left after cropping; a cleaner one would be better
+241,Mining and Drilling and Construction Machinery,Pipe wrench without a brand name,The only clean free picture shows a brand name; it is used

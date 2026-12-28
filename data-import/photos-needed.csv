@@ -70,3 +70,8 @@ trade_id,trade_name,item,note
 236,Building Insulation,XPS or EPS insulation board,Every free picture found had a busy background; asked as text questions instead
 236,Building Insulation,Moisture meter,No free picture found (picture search was too busy to answer); asked as a text question instead
 236,Building Insulation,Steel trowel alone in a larger size,The free picture is small (195 px) and shows a smooth and a notched trowel together; the question asks about the upper one
+34,Building Electrician,Insulation tester,Every free picture found had a busy background; asked as text questions instead
+34,Building Electrician,Cable lug,Free pictures were damaged by background removal; asked as a text question instead
+34,Building Electrician,PVC conduit,Every free picture found had a busy background; asked as text questions instead
+34,Building Electrician,Contactor photo,No suitable photo chosen; a drawing of its inside is used instead
+34,Building Electrician,"Clamp meter, multimeter, RCCB and MCB without a brand name",The clean free pictures used show brand names; unbranded ones would be better

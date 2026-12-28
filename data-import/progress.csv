@@ -39,7 +39,7 @@ trade_id,trade_name,status,question_count,picture_count
 205,Structural Steelworker,done,100,20
 241,Mining and Drilling and Construction Machinery,done,100,20
 236,Building Insulation,done,100,20
-34,Building Electrician,todo,0,0
+34,Building Electrician,done,100,20
 71,Power Lines Operator,todo,0,0
 41,Power Cable Connector,todo,0,0
 183,Electrical Craftsperson,todo,0,0

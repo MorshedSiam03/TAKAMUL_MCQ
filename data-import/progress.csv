@@ -28,7 +28,7 @@ trade_id,trade_name,status,question_count,picture_count
 4,Construction formwork Carpenter,done,100,20
 5,Plasterer,done,100,20
 6,Painting,done,100,20
-36,Tile setter,todo,0,0
+36,Tile setter,done,100,20
 63,Concrete,todo,0,0
 66,Gypsum Worker,todo,0,0
 15,Carpentry,todo,0,0

@@ -49,3 +49,8 @@ trade_id,trade_name,item,note
 21,Drilling and excavating,Drilling rig,Free pictures found had busy backgrounds; asked as text questions instead
 21,Drilling and excavating,Jackhammer (pneumatic breaker),No free picture found; asked as text questions instead
 21,Drilling and excavating,Trench shoring or trench box,No free picture found; asked as text questions instead
+158,Drilling Workers,Rotary hammer or hammer drill,Free pictures were damaged by background removal or had busy backgrounds; asked as text questions instead
+158,Drilling Workers,Pipe wrench without a brand name,The only clean free picture shows a brand name; it is used
+158,Drilling Workers,Earth auger,No free picture with a plain background found; asked as text questions instead
+158,Drilling Workers,Roller cone bit without marker lines,The clean free picture has thin label lines left after cropping; a cleaner one would be better
+158,Drilling Workers,Hole saw on a clean white background,Background removal left a small shadow and a thin line on the free picture used; a cleaner one would be better

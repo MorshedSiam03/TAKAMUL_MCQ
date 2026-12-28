@@ -34,7 +34,7 @@ trade_id,trade_name,status,question_count,picture_count
 15,Carpentry,done,100,20
 48,Stone mason,done,100,20
 154,Road Maintenance Workers,done,100,20
-21,Drilling and excavating,todo,0,0
+21,Drilling and excavating,done,100,20
 158,Drilling Workers,todo,0,0
 205,Structural Steelworker,todo,0,0
 241,Mining and Drilling and Construction Machinery,todo,0,0

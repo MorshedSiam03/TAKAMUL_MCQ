@@ -44,3 +44,8 @@ trade_id,trade_name,item,note
 154,Road Maintenance Workers,Jackhammer (pneumatic breaker),Every free picture found had a busy background; asked as text questions instead
 154,Road Maintenance Workers,Plate compactor photo,Every free photo found had a busy background; a technical drawing is used instead
 154,Road Maintenance Workers,Asphalt lute (rake),No free picture found (picture search was too busy to answer); asked as a text question instead
+21,Drilling and excavating,Tricone (roller cone) drill bit,The only free pictures found had a busy background; asked as text questions instead
+21,Drilling and excavating,Earth auger for soil,Free pictures had busy backgrounds or were patent drawings; asked as text questions instead
+21,Drilling and excavating,Drilling rig,Free pictures found had busy backgrounds; asked as text questions instead
+21,Drilling and excavating,Jackhammer (pneumatic breaker),No free picture found; asked as text questions instead
+21,Drilling and excavating,Trench shoring or trench box,No free picture found; asked as text questions instead

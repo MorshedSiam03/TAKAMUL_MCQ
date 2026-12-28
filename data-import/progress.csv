@@ -24,7 +24,7 @@ trade_id,trade_name,status,question_count,picture_count
 220,Cranes Worker,locked,44,0
 173,Farm worker,locked,110,0
 37,Builders,done,100,18
-2,Construction and Building,in progress,0,0
+2,Construction and Building,done,100,20
 4,Construction formwork Carpenter,todo,0,0
 5,Plasterer,todo,0,0
 6,Painting,todo,0,0

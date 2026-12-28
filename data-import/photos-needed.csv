@@ -65,3 +65,8 @@ trade_id,trade_name,item,note
 241,Mining and Drilling and Construction Machinery,PDC drill bit in a larger size,The clean free picture is small (209 px); a larger one would be better
 241,Mining and Drilling and Construction Machinery,Roller cone bit without marker lines,The clean free picture has thin label lines left after cropping; a cleaner one would be better
 241,Mining and Drilling and Construction Machinery,Pipe wrench without a brand name,The only clean free picture shows a brand name; it is used
+236,Building Insulation,Gas roofing torch,No free picture found (picture search was too busy to answer); asked as text questions instead
+236,Building Insulation,Acoustic foam panel,The only plain free picture shows a sphere-shaped sample and not a real panel; asked as a text question instead
+236,Building Insulation,XPS or EPS insulation board,Every free picture found had a busy background; asked as text questions instead
+236,Building Insulation,Moisture meter,No free picture found (picture search was too busy to answer); asked as a text question instead
+236,Building Insulation,Steel trowel alone in a larger size,The free picture is small (195 px) and shows a smooth and a notched trowel together; the question asks about the upper one

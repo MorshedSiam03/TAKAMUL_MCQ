@@ -152,3 +152,9 @@ trade_id,trade_name,item,note
 39,Blacksmith,Forge bellows or blower,No suitable clean free picture found (picture search was often too busy to answer); asked as text questions instead
 39,Blacksmith,Rivet without labels,The clean free drawing has the word rivet on it; asked as text questions instead
 39,Blacksmith,Center punch and ball peen hammer in a larger size,The clean free pictures used are small (206 px and 219 px); larger ones would be better
+10,Automotive Mechanics,Spark plug,Two free pictures were damaged by background removal; asked as a text question instead
+10,Automotive Mechanics,Car alternator,One free picture was damaged by background removal and another had a busy background; asked only in text
+10,Automotive Mechanics,Camshaft on a clean white background,Background removal left a ragged shadow under the free picture; not asked as a picture
+10,Automotive Mechanics,Car jack,Background removal left wood inside the free picture; asked as a text question instead
+10,Automotive Mechanics,Brake disc with caliper and oil filter,Free pictures found had busy backgrounds or showed bicycle parts; asked as text questions instead
+10,Automotive Mechanics,Multimeter and feeler gauge without a brand name,The clean free pictures used show brand names; unbranded ones would be better

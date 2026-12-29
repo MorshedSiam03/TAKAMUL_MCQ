@@ -55,7 +55,7 @@ trade_id,trade_name,status,question_count,picture_count
 191,Plate Worker,done,100,20
 155,Workshop Worker,done,100,20
 39,Blacksmith,done,100,20
-10,Automotive Mechanics,todo,0,0
+10,Automotive Mechanics,done,100,20
 42,Auto Mechanic,todo,0,0
 28,Mechanical,todo,0,0
 18,Machine repair,todo,0,0

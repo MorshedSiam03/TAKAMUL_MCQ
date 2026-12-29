@@ -148,3 +148,7 @@ trade_id,trade_name,item,note
 155,Workshop Worker,Bench grinder,The clean free picture shows a wet sharpening machine and the others had busy backgrounds; asked as text questions instead
 155,Workshop Worker,Angle grinder without a brand name,The unbranded free picture could not be downloaded (server too busy); asked as text questions instead
 155,Workshop Worker,Feeler gauge without a brand name,The clean free picture used shows a brand name on the handle; an unbranded one would be better
+39,Blacksmith,Swage block,Free picture was damaged by background removal; asked as a text question instead
+39,Blacksmith,Forge bellows or blower,No suitable clean free picture found (picture search was often too busy to answer); asked as text questions instead
+39,Blacksmith,Rivet without labels,The clean free drawing has the word rivet on it; asked as text questions instead
+39,Blacksmith,Center punch and ball peen hammer in a larger size,The clean free pictures used are small (206 px and 219 px); larger ones would be better

@@ -42,7 +42,7 @@ trade_id,trade_name,status,question_count,picture_count
 34,Building Electrician,done,100,20
 71,Power Lines Operator,done,100,20
 41,Power Cable Connector,done,100,20
-183,Electrical Craftsperson,todo,0,0
+183,Electrical Craftsperson,done,100,20
 45,Electrical Mechanic,todo,0,0
 40,Electrical Devices Maintenance Technician,todo,0,0
 14,Auto Electrician,todo,0,0

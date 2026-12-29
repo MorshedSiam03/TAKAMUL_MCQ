@@ -132,3 +132,9 @@ trade_id,trade_name,item,note
 182,Manual Welder,Wire brush,The free picture found was damaged when its background was removed; asked in text questions instead
 182,Manual Welder,Chipping hammer and leather welding gloves,No free picture found (picture search was too busy to answer); the glove sign and text questions are used instead
 182,Manual Welder,Clamp meter without a brand name,The free picture shows a brand name; it was cropped off together with the bottom of the meter
+203,Sheet Metalworker,Blind rivets before and after setting,Two free pictures were damaged by background removal; asked as text questions instead
+203,Sheet Metalworker,Hand seamer,No free picture found (picture search was too busy to answer); asked as a text question instead
+203,Sheet Metalworker,Nibbler,No free picture checked (picture search was too busy to answer); asked as a text question instead
+203,Sheet Metalworker,Guillotine shear without a brand name,The clean free picture used shows a brand name; an unbranded one would be better
+203,Sheet Metalworker,Center punch in a larger size,The clean free picture used is small (206 px); a larger one would be better
+203,Sheet Metalworker,Press brake photo,Free photos had busy backgrounds; a labelled drawing is used instead

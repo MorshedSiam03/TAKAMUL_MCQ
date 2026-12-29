@@ -58,7 +58,7 @@ trade_id,trade_name,status,question_count,picture_count
 10,Automotive Mechanics,done,100,20
 42,Auto Mechanic,done,100,20
 28,Mechanical,done,100,20
-18,Machine repair,todo,0,0
+18,Machine repair,done,100,20
 186,Mechanical Technician,todo,0,0
 44,Heavy Equipment Technician,todo,0,0
 19,Automotive Primary Service,todo,0,0

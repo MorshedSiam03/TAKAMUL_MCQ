@@ -52,7 +52,7 @@ trade_id,trade_name,status,question_count,picture_count
 11,Welding,done,100,20
 182,Manual Welder,done,100,20
 203,Sheet Metalworker,done,100,20
-191,Plate Worker,todo,0,0
+191,Plate Worker,done,100,20
 155,Workshop Worker,todo,0,0
 39,Blacksmith,todo,0,0
 10,Automotive Mechanics,todo,0,0

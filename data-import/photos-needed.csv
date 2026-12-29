@@ -138,3 +138,8 @@ trade_id,trade_name,item,note
 203,Sheet Metalworker,Guillotine shear without a brand name,The clean free picture used shows a brand name; an unbranded one would be better
 203,Sheet Metalworker,Center punch in a larger size,The clean free picture used is small (206 px); a larger one would be better
 203,Sheet Metalworker,Press brake photo,Free photos had busy backgrounds; a labelled drawing is used instead
+191,Plate Worker,Oxy-fuel cutting torch,Two free pictures were damaged by background removal and the clean drawing has labels that give away the answer; asked as text questions instead
+191,Plate Worker,Plate lifting clamp,No clean free picture found; asked as text questions instead
+191,Plate Worker,Guillotine shear without a brand name,The clean free picture used shows a brand name; an unbranded one would be better
+191,Plate Worker,"Center punch, eye bolt and bow shackle in a larger size",The clean free pictures used are small (about 200 to 260 px); larger ones would be better
+191,Plate Worker,Ball peen hammer photo,Two free pictures were damaged by background removal; an old line drawing of the head is used instead

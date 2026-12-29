@@ -44,7 +44,7 @@ trade_id,trade_name,status,question_count,picture_count
 41,Power Cable Connector,done,100,20
 183,Electrical Craftsperson,done,100,20
 45,Electrical Mechanic,done,100,20
-40,Electrical Devices Maintenance Technician,todo,0,0
+40,Electrical Devices Maintenance Technician,done,100,20
 14,Auto Electrician,todo,0,0
 13,Electronic Telecom,todo,0,0
 35,Plumber,todo,0,0

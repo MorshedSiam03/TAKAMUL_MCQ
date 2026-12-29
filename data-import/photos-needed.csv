@@ -96,3 +96,8 @@ trade_id,trade_name,item,note
 45,Electrical Mechanic,Insulation tester,No free picture found (picture search was too busy to answer); asked as text questions instead
 45,Electrical Mechanic,Emergency stop button in a larger size,The clean free picture used is small (221 px); a larger one would be better
 45,Electrical Mechanic,"Multimeter, RCCB and MCB without a brand name",The clean free pictures used show brand names; unbranded ones would be better
+40,Electrical Devices Maintenance Technician,Motor run capacitor photo,The free photo found was a start capacitor with text that gives away the answer; a circuit drawing is used instead
+40,Electrical Devices Maintenance Technician,Bimetal thermostat,Free picture was damaged by background removal; asked as text questions instead
+40,Electrical Devices Maintenance Technician,Refrigerator compressor,Free pictures found had busy backgrounds; asked as text questions instead
+40,Electrical Devices Maintenance Technician,Microwave magnetron,No suitable clean free picture found; asked as a text question instead
+40,Electrical Devices Maintenance Technician,Washing machine drain pump,No free picture found (picture search was too busy to answer); asked as a text question instead

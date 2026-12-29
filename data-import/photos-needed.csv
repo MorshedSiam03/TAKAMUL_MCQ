@@ -118,3 +118,8 @@ trade_id,trade_name,item,note
 35,Plumber,Check valve,No free picture found (picture search was too busy to answer); asked as a text question instead
 35,Plumber,Pipe wrench without a brand name,The clean free picture used shows a brand name; an unbranded one would be better
 35,Plumber,Ball valve on a clean white background,The free picture used has a hard shadow beside the handle; a cleaner one would be better
+38,Pipe Installer,Pipe flange,Every free picture found had a busy background or showed something else; asked as text questions instead
+38,Pipe Installer,Gate valve,Free picture was damaged by background removal; asked only in text
+38,Pipe Installer,Ratchet cutter for plastic pipe,Background removal left patches of cardboard around the free picture; not asked
+38,Pipe Installer,Pipe threading die stock,No free picture found (picture search was too busy to answer); asked as a text question instead
+38,Pipe Installer,Butterfly valve without a brand name,The clean free picture used shows a small brand name; an unbranded one would be better

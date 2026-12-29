@@ -48,7 +48,7 @@ trade_id,trade_name,status,question_count,picture_count
 14,Auto Electrician,done,100,20
 13,Electronic Telecom,done,100,20
 35,Plumber,done,100,20
-38,Pipe Installer,todo,0,0
+38,Pipe Installer,done,100,20
 11,Welding,todo,0,0
 182,Manual Welder,todo,0,0
 203,Sheet Metalworker,todo,0,0

@@ -45,7 +45,7 @@ trade_id,trade_name,status,question_count,picture_count
 183,Electrical Craftsperson,done,100,20
 45,Electrical Mechanic,done,100,20
 40,Electrical Devices Maintenance Technician,done,100,20
-14,Auto Electrician,todo,0,0
+14,Auto Electrician,done,100,20
 13,Electronic Telecom,todo,0,0
 35,Plumber,todo,0,0
 38,Pipe Installer,todo,0,0

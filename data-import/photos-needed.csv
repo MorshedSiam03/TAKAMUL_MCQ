@@ -101,3 +101,10 @@ trade_id,trade_name,item,note
 40,Electrical Devices Maintenance Technician,Refrigerator compressor,Free pictures found had busy backgrounds; asked as text questions instead
 40,Electrical Devices Maintenance Technician,Microwave magnetron,No suitable clean free picture found; asked as a text question instead
 40,Electrical Devices Maintenance Technician,Washing machine drain pump,No free picture found (picture search was too busy to answer); asked as a text question instead
+14,Auto Electrician,Car alternator,Free photo was damaged by background removal and the clean drawing has labels that give away the answer; asked as text questions instead
+14,Auto Electrician,Blade fuses,Free picture was damaged by background removal; asked as text questions instead
+14,Auto Electrician,Car battery,No free picture found (picture search was too busy to answer); asked as text questions instead
+14,Auto Electrician,Spark plug,No suitable clean free picture found (picture search was often too busy to answer); not asked as a picture
+14,Auto Electrician,H4 headlight bulb,No free picture found (picture search was too busy to answer); asked as a text question instead
+14,Auto Electrician,Carbon brushes on a clean white background,Background removal left some brown shadow beside the brushes; a cleaner one would be better
+14,Auto Electrician,"Multimeter, clamp meter and crimping tool without a brand name",The clean free pictures used show brand names; unbranded ones would be better

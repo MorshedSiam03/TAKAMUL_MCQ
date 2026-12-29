@@ -47,7 +47,7 @@ trade_id,trade_name,status,question_count,picture_count
 40,Electrical Devices Maintenance Technician,done,100,20
 14,Auto Electrician,done,100,20
 13,Electronic Telecom,done,100,20
-35,Plumber,todo,0,0
+35,Plumber,done,100,20
 38,Pipe Installer,todo,0,0
 11,Welding,todo,0,0
 182,Manual Welder,todo,0,0

@@ -113,3 +113,8 @@ trade_id,trade_name,item,note
 13,Electronic Telecom,Electrolytic capacitor photo,The clean free photo shows a brand name and a ruler; the drawing symbol is used instead
 13,Electronic Telecom,Common satellite dish LNB without a brand name,The clean free picture used is an uncommon flange type with small maker text; a common one would be better
 13,Electronic Telecom,Multimeter without a brand name,The clean free picture used shows a brand name; an unbranded one would be better
+35,Plumber,Gate valve,Free picture was damaged by background removal; asked as text questions instead
+35,Plumber,PTFE thread seal tape,Free picture was damaged by background removal; asked as text questions instead
+35,Plumber,Check valve,No free picture found (picture search was too busy to answer); asked as a text question instead
+35,Plumber,Pipe wrench without a brand name,The clean free picture used shows a brand name; an unbranded one would be better
+35,Plumber,Ball valve on a clean white background,The free picture used has a hard shadow beside the handle; a cleaner one would be better

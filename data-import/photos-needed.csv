@@ -143,3 +143,8 @@ trade_id,trade_name,item,note
 191,Plate Worker,Guillotine shear without a brand name,The clean free picture used shows a brand name; an unbranded one would be better
 191,Plate Worker,"Center punch, eye bolt and bow shackle in a larger size",The clean free pictures used are small (about 200 to 260 px); larger ones would be better
 191,Plate Worker,Ball peen hammer photo,Two free pictures were damaged by background removal; an old line drawing of the head is used instead
+155,Workshop Worker,Three-leg bearing puller,Background removal left patches of wood around the free picture; asked as a text question instead
+155,Workshop Worker,Center punch,Free picture was damaged by background removal and the drawing found showed another tool with labels; asked in text questions instead
+155,Workshop Worker,Bench grinder,The clean free picture shows a wet sharpening machine and the others had busy backgrounds; asked as text questions instead
+155,Workshop Worker,Angle grinder without a brand name,The unbranded free picture could not be downloaded (server too busy); asked as text questions instead
+155,Workshop Worker,Feeler gauge without a brand name,The clean free picture used shows a brand name on the handle; an unbranded one would be better

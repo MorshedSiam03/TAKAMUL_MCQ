@@ -53,7 +53,7 @@ trade_id,trade_name,status,question_count,picture_count
 182,Manual Welder,done,100,20
 203,Sheet Metalworker,done,100,20
 191,Plate Worker,done,100,20
-155,Workshop Worker,todo,0,0
+155,Workshop Worker,done,100,20
 39,Blacksmith,todo,0,0
 10,Automotive Mechanics,todo,0,0
 42,Auto Mechanic,todo,0,0

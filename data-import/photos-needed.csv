@@ -174,3 +174,8 @@ trade_id,trade_name,item,note
 186,Mechanical Technician,Lifting shackle,The free drawing found showed leg irons instead; not asked as a picture
 186,Mechanical Technician,Eye bolt in a larger size,The clean free picture used is small (256 px); a larger one would be better
 186,Mechanical Technician,Pressure gauge without a brand name,The clean free picture used shows a brand name; an unbranded one would be better
+44,Heavy Equipment Technician,Hydraulic cylinder,No free picture found (picture search was too busy to answer); asked as text questions instead
+44,Heavy Equipment Technician,Grease gun,No free picture found (picture search was too busy to answer); greasing is asked as text questions instead
+44,Heavy Equipment Technician,Wheel loader,No free picture found (picture search was too busy to answer); asked as text questions instead
+44,Heavy Equipment Technician,Pressure gauge and feeler gauge without a brand name,The clean free pictures used show brand names; unbranded ones would be better
+44,Heavy Equipment Technician,Piston and connecting rod in a larger size,The clean free picture used is small (235 px); a larger one would be better

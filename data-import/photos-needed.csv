@@ -88,3 +88,11 @@ trade_id,trade_name,item,note
 183,Electrical Craftsperson,Overload relay and emergency stop button in a larger size,The clean free pictures used are small (202 px and 211 px); larger ones would be better
 183,Electrical Craftsperson,"Clamp meter, multimeter, breaker and crimping tool without a brand name",The clean free pictures used show brand names; unbranded ones would be better
 183,Electrical Craftsperson,Cut-open motor on a clean white background,Background removal left small patches and part of a museum label; a cleaner one would be better
+45,Electrical Mechanic,Contactor photo,Background removal left blue patches around the free photo; the drawing symbol is used instead
+45,Electrical Mechanic,Thermal overload relay photo,Two free photos were damaged by background removal; the drawing symbol is used instead
+45,Electrical Mechanic,Three-leg bearing puller,Background removal left patches of wood around the free picture; asked as a text question instead
+45,Electrical Mechanic,Limit switch,Free picture was damaged by background removal; asked as a text question instead
+45,Electrical Mechanic,Knife-blade HRC fuse,Free picture was damaged by background removal; asked as a text question instead
+45,Electrical Mechanic,Insulation tester,No free picture found (picture search was too busy to answer); asked as text questions instead
+45,Electrical Mechanic,Emergency stop button in a larger size,The clean free picture used is small (221 px); a larger one would be better
+45,Electrical Mechanic,"Multimeter, RCCB and MCB without a brand name",The clean free pictures used show brand names; unbranded ones would be better

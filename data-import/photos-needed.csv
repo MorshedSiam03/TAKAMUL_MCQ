@@ -182,3 +182,11 @@ trade_id,trade_name,item,note
 19,Automotive Primary Service,Car jack (scissor or bottle) without printed text,Background removal left wood inside the scissor jack picture and the bottle jacks had their name and brand printed on them; not used as a picture
 19,Automotive Primary Service,Oil filter without printed text,The clean free picture used has German text on the body; a plain one would be better
 19,Automotive Primary Service,"Tyre changer, wheel balancer and torque wrench",No suitable clean free picture found; asked as text questions instead
+30,Car body Repair,Body hammer and dolly,No free picture found (picture search was often too busy to answer); asked as text questions instead
+30,Car body Repair,Locking pliers,Background removal cut off the upper jaw of the free picture; a G-clamp picture is used instead
+30,Car body Repair,Paint spray gun,Free pictures found had busy backgrounds; asked as a text question instead
+30,Car body Repair,Suction cup lifter for glass,The only free picture found had a busy background; asked as a text question instead
+30,Car body Repair,Masking tape roll,Background removal left dark lines around the free picture; asked in a text question instead
+30,Car body Repair,Random orbital sander without a brand name,The clean free picture used shows a brand name; an unbranded one would be better
+30,Car body Repair,Tin snips in a larger size,The clean free drawing used is small (372 px); a larger one would be better
+30,Car body Repair,Spot weld cross-section without label lines,Thin label lines are left after cropping the free drawing; a cleaner one would be better

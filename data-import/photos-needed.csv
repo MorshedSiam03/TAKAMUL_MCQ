@@ -179,3 +179,6 @@ trade_id,trade_name,item,note
 44,Heavy Equipment Technician,Wheel loader,No free picture found (picture search was too busy to answer); asked as text questions instead
 44,Heavy Equipment Technician,Pressure gauge and feeler gauge without a brand name,The clean free pictures used show brand names; unbranded ones would be better
 44,Heavy Equipment Technician,Piston and connecting rod in a larger size,The clean free picture used is small (235 px); a larger one would be better
+19,Automotive Primary Service,Car jack (scissor or bottle) without printed text,Background removal left wood inside the scissor jack picture and the bottle jacks had their name and brand printed on them; not used as a picture
+19,Automotive Primary Service,Oil filter without printed text,The clean free picture used has German text on the body; a plain one would be better
+19,Automotive Primary Service,"Tyre changer, wheel balancer and torque wrench",No suitable clean free picture found; asked as text questions instead

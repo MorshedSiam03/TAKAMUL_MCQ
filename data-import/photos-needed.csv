@@ -123,3 +123,8 @@ trade_id,trade_name,item,note
 38,Pipe Installer,Ratchet cutter for plastic pipe,Background removal left patches of cardboard around the free picture; not asked
 38,Pipe Installer,Pipe threading die stock,No free picture found (picture search was too busy to answer); asked as a text question instead
 38,Pipe Installer,Butterfly valve without a brand name,The clean free picture used shows a small brand name; an unbranded one would be better
+11,Welding,Welding helmet photo,No free picture found (picture search was often too busy to answer); the welding mask sign is used instead
+11,Welding,TIG torch,Free pictures found had busy backgrounds; asked as text questions instead
+11,Welding,"Weld defects (undercut, porosity, overlap)",No free picture found; asked as text questions instead
+11,Welding,"Oxy-acetylene flame types (neutral, carburizing, oxidizing)",No free picture found; asked as a text question instead
+11,Welding,Chipping hammer and wire brush,No free picture found (picture search was too busy to answer); asked as text questions instead

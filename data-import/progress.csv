@@ -49,7 +49,7 @@ trade_id,trade_name,status,question_count,picture_count
 13,Electronic Telecom,done,100,20
 35,Plumber,done,100,20
 38,Pipe Installer,done,100,20
-11,Welding,todo,0,0
+11,Welding,done,100,20
 182,Manual Welder,todo,0,0
 203,Sheet Metalworker,todo,0,0
 191,Plate Worker,todo,0,0

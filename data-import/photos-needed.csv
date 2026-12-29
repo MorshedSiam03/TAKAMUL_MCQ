@@ -190,3 +190,6 @@ trade_id,trade_name,item,note
 30,Car body Repair,Random orbital sander without a brand name,The clean free picture used shows a brand name; an unbranded one would be better
 30,Car body Repair,Tin snips in a larger size,The clean free drawing used is small (372 px); a larger one would be better
 30,Car body Repair,Spot weld cross-section without label lines,Thin label lines are left after cropping the free drawing; a cleaner one would be better
+43,Auto plumber,Body hammer and dolly,Picture search was too busy to answer; asked as text questions instead
+43,Auto plumber,Gas welding torch,No clean picture found; commons:File:Gas cutting torch.JPG was not tried
+43,Auto plumber,"Ball peen hammer, tin snips and centre punch in a larger size","The clean free pictures used are small (219, 372 and 206 px); larger ones would be better"

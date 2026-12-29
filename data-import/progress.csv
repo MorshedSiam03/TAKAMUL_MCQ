@@ -63,7 +63,7 @@ trade_id,trade_name,status,question_count,picture_count
 44,Heavy Equipment Technician,done,100,20
 19,Automotive Primary Service,done,100,20
 30,Car body Repair,done,100,20
-43,Auto plumber,todo,0,0
+43,Auto plumber,done,100,20
 215,Vehicle Spray Painter,todo,0,0
 47,HVAC Mechanic,todo,0,0
 12,Heating Ventilation and Air Conditioning,todo,0,0

@@ -161,3 +161,7 @@ trade_id,trade_name,item,note
 42,Auto Mechanic,Spark plug,Background removal left red patches and a brand name on the free picture; asked as a text question instead
 42,Auto Mechanic,Piston with rings in a larger size,The clean free picture used is small (230 px); a larger one would be better
 42,Auto Mechanic,Oil filter and feeler gauge without printed text or brand,The clean free pictures used show printed text or a brand name; plain ones would be better
+28,Mechanical,Grease gun,No suitable free picture found (picture search was often too busy to answer); greasing is asked as a text question instead
+28,Mechanical,Circlip pliers,Two free pictures were damaged by background removal and the third was too small (100 px); not asked
+28,Mechanical,Feeler gauge without a brand name,The clean free picture used shows a brand name on the handle; an unbranded one would be better
+28,Mechanical,Spark plug without labels,The clean free drawing used has English part labels but not the name of the item; an unlabelled one would be better

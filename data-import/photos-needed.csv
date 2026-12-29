@@ -193,3 +193,6 @@ trade_id,trade_name,item,note
 43,Auto plumber,Body hammer and dolly,Picture search was too busy to answer; asked as text questions instead
 43,Auto plumber,Gas welding torch,No clean picture found; commons:File:Gas cutting torch.JPG was not tried
 43,Auto plumber,"Ball peen hammer, tin snips and centre punch in a larger size","The clean free pictures used are small (219, 372 and 206 px); larger ones would be better"
+215,Vehicle Spray Painter,Air compressor without printed text,The free picture had its name and brand printed on it and kept yellow background; a safety sign question is used instead
+215,Vehicle Spray Painter,"Car polisher, viscosity cup and wet film gauge",No suitable clean free picture found; asked as text questions instead
+215,Vehicle Spray Painter,Orbital sander and masking tape roll without a brand name,The clean free pictures used show brand names; unbranded ones would be better

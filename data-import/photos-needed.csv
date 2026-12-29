@@ -196,3 +196,7 @@ trade_id,trade_name,item,note
 215,Vehicle Spray Painter,Air compressor without printed text,The free picture had its name and brand printed on it and kept yellow background; a safety sign question is used instead
 215,Vehicle Spray Painter,"Car polisher, viscosity cup and wet film gauge",No suitable clean free picture found; asked as text questions instead
 215,Vehicle Spray Painter,Orbital sander and masking tape roll without a brand name,The clean free pictures used show brand names; unbranded ones would be better
+47,HVAC Mechanic,Manifold gauge set and hermetic compressor,Free pictures found had busy backgrounds; asked as text questions instead
+47,HVAC Mechanic,"Flaring tool, vacuum pump and vane anemometer",No clean free picture found (picture search was often too busy to answer); asked as text questions instead
+47,HVAC Mechanic,Infrared thermometer,Removing the background damaged the hand in the free picture; asked as a text question instead
+47,HVAC Mechanic,Clamp meter and multimeter without a brand name,The clean free pictures used show brand names; unbranded ones would be better

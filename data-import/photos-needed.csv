@@ -158,3 +158,6 @@ trade_id,trade_name,item,note
 10,Automotive Mechanics,Car jack,Background removal left wood inside the free picture; asked as a text question instead
 10,Automotive Mechanics,Brake disc with caliper and oil filter,Free pictures found had busy backgrounds or showed bicycle parts; asked as text questions instead
 10,Automotive Mechanics,Multimeter and feeler gauge without a brand name,The clean free pictures used show brand names; unbranded ones would be better
+42,Auto Mechanic,Spark plug,Background removal left red patches and a brand name on the free picture; asked as a text question instead
+42,Auto Mechanic,Piston with rings in a larger size,The clean free picture used is small (230 px); a larger one would be better
+42,Auto Mechanic,Oil filter and feeler gauge without printed text or brand,The clean free pictures used show printed text or a brand name; plain ones would be better

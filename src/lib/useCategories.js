@@ -1,16 +1,19 @@
 import { useEffect, useMemo, useState } from 'react';
 import categoryConfig from '../data/categories.json';
 import { newTrades } from './occupationSearch';
+import { TRADE_CACHE } from './tradeCache';
 
 // Exam sections and questions are managed in the SVTC admin panel (Admin → MCQ Exams) and read from
 // the SVTC API. The app shows something at once, in this order of preference:
-//   1. the last copy downloaded from the API (kept in localStorage, so it also works offline)
+//   1. the last copy downloaded from the API (kept in the browser's cache storage, so it also works offline)
 //   2. the question banks bundled in src/data (first visit, or if the API cannot be reached)
 // and then swaps in the fresh list from the API when it arrives.
 // New exam trades (public/trades) are added to that list without their questions: see lib/tradeExam.js.
+// One that is also in SVTC, under the same id, comes from SVTC.
 const API_URL = (import.meta.env.VITE_SVTC_API_URL || 'https://svtc-api.deshmedicalbd.com').replace(/\/$/, '');
 const SOURCE_URL = `${API_URL}/api/mcq/public`;
-const CACHE_KEY = 'takamul_mcq_sections_v1';
+const OLD_CACHE_KEY = 'takamul_mcq_sections_v1'; // localStorage, until the list outgrew its limit
+const CACHE_URL = '/saved/svtc-sections.json'; // only a name in the cache, not a file on the site
 // Generous, because the full list is large and older devices are often on slow connections.
 const TIMEOUT_MS = 60000;
 const MAX_ATTEMPTS = 2;
@@ -34,18 +37,21 @@ const isUsable = (sections) =>
 // their trades get new question files instead.
 const isReadable = (category) => !category.questions.every((q) => /\?{3,}/.test(q.question));
 
-function readCache() {
+async function readCache() {
   try {
-    const cached = JSON.parse(localStorage.getItem(CACHE_KEY));
-    return isUsable(cached?.sections) ? cached.sections : null;
+    const saved = await (await caches.open(TRADE_CACHE)).match(CACHE_URL);
+    const sections = saved ? await saved.json() : JSON.parse(localStorage.getItem(OLD_CACHE_KEY))?.sections;
+    return isUsable(sections) ? sections : null;
   } catch {
     return null;
   }
 }
 
-function writeCache(sections) {
+async function writeCache(sections) {
   try {
-    localStorage.setItem(CACHE_KEY, JSON.stringify({ savedAt: Date.now(), sections }));
+    const copy = new Response(JSON.stringify(sections), { headers: { 'Content-Type': 'application/json' } });
+    await (await caches.open(TRADE_CACHE)).put(CACHE_URL, copy);
+    localStorage.removeItem(OLD_CACHE_KEY);
   } catch {
     // Storage full or blocked (private mode): the app still works, it just re-downloads next time.
   }
@@ -89,10 +95,13 @@ function loadRemote() {
 
 /** { categories, loading }: loading is true until the API has answered (or failed). */
 export default function useCategories() {
-  const [state, setState] = useState(() => ({ categories: readCache() ?? bundledCategories, loading: true }));
+  const [state, setState] = useState({ categories: bundledCategories, loading: true });
 
   useEffect(() => {
     let active = true;
+    readCache().then((sections) => {
+      if (active && sections) setState((current) => (current.loading ? { ...current, categories: sections } : current));
+    });
     loadRemote().then((sections) => {
       if (active) setState((current) => ({ categories: sections ?? current.categories, loading: false }));
     });
@@ -101,6 +110,9 @@ export default function useCategories() {
     };
   }, []);
 
-  const categories = useMemo(() => [...state.categories.filter(isReadable), ...newTrades], [state.categories]);
+  const categories = useMemo(() => {
+    const ids = new Set(state.categories.map((category) => category.id));
+    return [...state.categories.filter(isReadable), ...newTrades.filter((trade) => !ids.has(trade.id))];
+  }, [state.categories]);
   return { categories, loading: state.loading };
 }

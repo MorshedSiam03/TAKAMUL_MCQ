@@ -73,7 +73,8 @@ trade_id,trade_name,status,question_count,picture_count
 60,Truck Drivers,done,100,20
 55,Heavy Truck Drivers,done,100,20
 73,Trailer Truck Driver,done,100,20
-51,Bus Driver,todo,0,0
+242,Metal and Chemical and Pharma Machine Operation,done,100,20
+51,Bus Driver,in progress,100,20
 72,Taxi Driver,todo,0,0
 210,Forklift driver,todo,0,0
 166,Transport Car Workers,todo,0,0
@@ -106,7 +107,6 @@ trade_id,trade_name,status,question_count,picture_count
 246,Leather and Footwear Machinery,todo,0,0
 249,Boilers and Turbines and Specialist Machinery,todo,0,0
 248,Materials Processing Machinery,todo,0,0
-242,Metal and Chemical and Pharma Machine Operation,todo,0,0
 243,Rubber and Plastics Machinery,todo,0,0
 244,Paper and Cardboard Machinery,todo,0,0
 245,Textile Machinery,todo,0,0

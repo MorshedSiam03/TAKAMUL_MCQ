@@ -225,3 +225,8 @@ trade_id,trade_name,item,note
 73,Trailer Truck Driver,Fifth wheel coupling photo,Every free picture found had a busy background; a numbered drawing is used instead
 73,Trailer Truck Driver,Container twistlock,The only free picture with an even background was damaged by background removal; asked as text questions instead
 73,Trailer Truck Driver,Chain load binder without a brand name,The clean free picture used has a small brand name moulded on it; an unbranded one would be better
+242,Metal and Chemical and Pharma Machine Operation,Bench grinder without a brand name,The clean free picture used shows a brand name and has one wet wheel; a plain unbranded one would be better
+242,Metal and Chemical and Pharma Machine Operation,Centrifugal pump cut open without labels,The free drawing tried was a maths diagram and the others have part names on them; asked as text questions and a valve drawing is used instead
+242,Metal and Chemical and Pharma Machine Operation,Ball mill drawing without English labels,The clean free drawing used has English part labels but they do not give the answer; an unlabelled one would be better
+242,Metal and Chemical and Pharma Machine Operation,Crucible or foundry ladle,Free pictures found had busy backgrounds; asked as text questions instead
+242,Metal and Chemical and Pharma Machine Operation,"Respirator, infrared thermometer and paint spray gun photos",Picture search was too busy to answer; a respirator drawing is used and the others are asked in text or not used

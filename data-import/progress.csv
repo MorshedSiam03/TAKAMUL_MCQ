@@ -68,7 +68,7 @@ trade_id,trade_name,status,question_count,picture_count
 47,HVAC Mechanic,done,100,20
 12,Heating Ventilation and Air Conditioning,done,100,20
 196,Machinist,done,100,20
-198,Machine Operator,todo,0,0
+198,Machine Operator,done,100,20
 3,Blacksmithing,todo,0,0
 60,Truck Drivers,todo,0,0
 55,Heavy Truck Drivers,todo,0,0

@@ -222,3 +222,6 @@ trade_id,trade_name,item,note
 55,Heavy Truck Drivers,Hydraulic bottle jack without a label,The clean free picture has its name printed on the label; asked as a text question instead
 55,Heavy Truck Drivers,Truck leaf spring,Only old technical drawings had a clean background; asked as a text question instead
 55,Heavy Truck Drivers,Truck brake shoe photo,A cropped line drawing is used; a real photo would be better
+73,Trailer Truck Driver,Fifth wheel coupling photo,Every free picture found had a busy background; a numbered drawing is used instead
+73,Trailer Truck Driver,Container twistlock,The only free picture with an even background was damaged by background removal; asked as text questions instead
+73,Trailer Truck Driver,Chain load binder without a brand name,The clean free picture used has a small brand name moulded on it; an unbranded one would be better

@@ -210,3 +210,8 @@ trade_id,trade_name,item,note
 196,Machinist,Steady rest in a larger size,The clean free picture used is small (292 px); a larger one would be better
 196,Machinist,Modern lathe with clear part letters,The free drawing used is from 1911 and its letters are small; a clearer one would be better
 196,Machinist,Tap wrench and gauge blocks without a brand name,The clean free pictures used show small brand names; unbranded ones would be better
+3,Blacksmithing,Infrared thermometer,Background removal damaged the hand in the free picture; asked as a text question instead
+3,Blacksmithing,Modern power hammer and forging press,Only an old steam hammer drawing had a clean background; a modern photo would be better
+3,Blacksmithing,"Leaf spring, sharpening stones and box jaw tongs",No suitable clean free picture found (picture search was often too busy to answer); asked as text questions instead
+3,Blacksmithing,"Wet grinder, plate shear and feeler gauge without a brand name",The clean free pictures used show brand names; unbranded ones would be better
+3,Blacksmithing,Eye bolt and emergency stop button in a larger size,The clean free pictures used are small (256 px and 202 px); larger ones would be better

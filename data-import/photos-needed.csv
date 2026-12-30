@@ -204,3 +204,9 @@ trade_id,trade_name,item,note
 12,Heating Ventilation and Air Conditioning,Heat pump reversing valve,The free picture found had a busy background; not used
 12,Heating Ventilation and Air Conditioning,"Hygrometer, blind rivet gun and axial fan",No picture found (picture search was often too busy to answer); not used as picture questions
 12,Heating Ventilation and Air Conditioning,Tin snips in a larger size,The clean free drawing used is small (372 px); a larger photo would be better
+196,Machinist,End mills (two flute and four flute),Background removal left ragged shadows and holes in the free picture; asked as text questions instead
+196,Machinist,Lathe tool bits and carbide inserts,Background removal destroyed parts of the free picture; asked as text questions instead
+196,Machinist,V-block,No free picture found (picture search was often too busy to answer); asked as a text question instead
+196,Machinist,Steady rest in a larger size,The clean free picture used is small (292 px); a larger one would be better
+196,Machinist,Modern lathe with clear part letters,The free drawing used is from 1911 and its letters are small; a clearer one would be better
+196,Machinist,Tap wrench and gauge blocks without a brand name,The clean free pictures used show small brand names; unbranded ones would be better

@@ -1,4 +1,8 @@
 trade_id,trade_name,item,note
+60,Truck Drivers,Wheel chock,No free picture of a truck wheel chock with a plain background found; asked as a text question instead
+60,Truck Drivers,Hydraulic bottle jack,Every free picture found had a busy background; asked as a text question instead
+60,Truck Drivers,Engine oil filter,The free picture has the word Filter printed on it and was slightly damaged by background removal
+60,Truck Drivers,Truck battery without a brand name,The only clean free picture shows a large brand name
 37,Builders,Drum concrete mixer,Every free picture found had a busy background; asked as a text question instead
 37,Builders,Concrete slump test (cone and heap),Every free picture found had a busy background; asked as a text question instead
 37,Builders,Hollow concrete block,Free picture was damaged by background removal

@@ -86,5 +86,9 @@ export function buildCatalog() {
     return [o.english_name, o.bangla_name, [...new Set(exams)]];
   });
 
-  return { trades: [...trades, ...ownNames], occupations };
+  // Exams already imported into SVTC (svtc-exams.csv): hiding or deleting one there also takes it off the site.
+  const inSvtc = new Set(readCsv('svtc-exams.csv').map((e) => e.exam_id));
+  const exams = [...trades, ...ownNames].map((t) => ({ ...t, inSvtc: inSvtc.has(t.id) }));
+
+  return { trades: exams, occupations };
 }

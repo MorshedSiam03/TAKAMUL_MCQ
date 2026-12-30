@@ -9,7 +9,8 @@ import { TRADE_CACHE } from './tradeCache';
 //   2. the question banks bundled in src/data (first visit, or if the API cannot be reached)
 // and then swaps in the fresh list from the API when it arrives.
 // New exam trades (public/trades) are added to that list without their questions: see lib/tradeExam.js.
-// One that is also in SVTC, under the same id, comes from SVTC.
+// One that was imported into SVTC (inSvtc) comes from there, under the same id; its file is used only until a list
+// from SVTC with these exams has arrived.
 const API_URL = (import.meta.env.VITE_SVTC_API_URL || 'https://svtc-api.deshmedicalbd.com').replace(/\/$/, '');
 const SOURCE_URL = `${API_URL}/api/mcq/public`;
 const OLD_CACHE_KEY = 'takamul_mcq_sections_v1'; // localStorage, until the list outgrew its limit
@@ -112,7 +113,9 @@ export default function useCategories() {
 
   const categories = useMemo(() => {
     const ids = new Set(state.categories.map((category) => category.id));
-    return [...state.categories.filter(isReadable), ...newTrades.filter((trade) => !ids.has(trade.id))];
+    const svtcHasTrades = newTrades.some((trade) => trade.inSvtc && ids.has(trade.id));
+    const fromFiles = newTrades.filter((trade) => !ids.has(trade.id) && !(trade.inSvtc && svtcHasTrades));
+    return [...state.categories.filter(isReadable), ...fromFiles];
   }, [state.categories]);
   return { categories, loading: state.loading };
 }

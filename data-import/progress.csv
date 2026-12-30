@@ -66,7 +66,7 @@ trade_id,trade_name,status,question_count,picture_count
 43,Auto plumber,done,100,20
 215,Vehicle Spray Painter,done,100,20
 47,HVAC Mechanic,done,100,20
-12,Heating Ventilation and Air Conditioning,todo,0,0
+12,Heating Ventilation and Air Conditioning,done,100,20
 196,Machinist,todo,0,0
 198,Machine Operator,todo,0,0
 3,Blacksmithing,todo,0,0

@@ -71,11 +71,20 @@ export function buildCatalog() {
       };
     });
 
+  // Occupations that show the exam of their trade under their own name (exam-names.csv).
+  const ownNames = readCsv('exam-names.csv').flatMap((n) => {
+    const trade = trades.find((t) => t.tradeId === tradeOf.get(n.occupation_no));
+    if (!trade) return [];
+    return [{ ...trade, id: `occupation-${n.occupation_no}`, title: n.title, headerTitle: n.header_title, description: n.description }];
+  });
+  const ownIds = new Set(ownNames.map((n) => n.id));
+
   const occupations = readCsv('occupations.csv').map((o) => {
     const tradeId = tradeOf.get(o.no);
-    const exams = [byOccupation.get(o.no), byTrade.get(tradeId) ?? `trade-${tradeId}`].filter(Boolean);
+    const own = `occupation-${o.no}`;
+    const exams = [ownIds.has(own) && own, byOccupation.get(o.no), byTrade.get(tradeId) ?? `trade-${tradeId}`].filter(Boolean);
     return [o.english_name, o.bangla_name, [...new Set(exams)]];
   });
 
-  return { trades, occupations };
+  return { trades: [...trades, ...ownNames], occupations };
 }

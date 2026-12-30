@@ -71,7 +71,7 @@ trade_id,trade_name,status,question_count,picture_count
 198,Machine Operator,done,100,20
 3,Blacksmithing,done,100,20
 60,Truck Drivers,done,100,20
-55,Heavy Truck Drivers,todo,0,0
+55,Heavy Truck Drivers,done,100,20
 73,Trailer Truck Driver,todo,0,0
 51,Bus Driver,todo,0,0
 72,Taxi Driver,todo,0,0

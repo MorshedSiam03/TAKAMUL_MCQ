@@ -219,3 +219,6 @@ trade_id,trade_name,item,note
 3,Blacksmithing,"Leaf spring, sharpening stones and box jaw tongs",No suitable clean free picture found (picture search was often too busy to answer); asked as text questions instead
 3,Blacksmithing,"Wet grinder, plate shear and feeler gauge without a brand name",The clean free pictures used show brand names; unbranded ones would be better
 3,Blacksmithing,Eye bolt and emergency stop button in a larger size,The clean free pictures used are small (256 px and 202 px); larger ones would be better
+55,Heavy Truck Drivers,Hydraulic bottle jack without a label,The clean free picture has its name printed on the label; asked as a text question instead
+55,Heavy Truck Drivers,Truck leaf spring,Only old technical drawings had a clean background; asked as a text question instead
+55,Heavy Truck Drivers,Truck brake shoe photo,A cropped line drawing is used; a real photo would be better
